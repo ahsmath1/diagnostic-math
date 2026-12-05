@@ -1,0 +1,128 @@
+[
+ {
+  "id": "T01",
+  "label": "Importer les 39 élèves du fichier fourni",
+  "ok": true,
+  "detail": "aperçu=39, en base=39"
+ },
+ {
+  "id": "T02",
+  "label": "Noms arabes identiques au fichier Excel (comparaison exacte)",
+  "ok": true,
+  "detail": "39/39 identiques=True; espaces doubles conservés=True; affichage DOM n°4 ok=True"
+ },
+ {
+  "id": "S01",
+  "label": "Doublon de numéro refusé",
+  "ok": true,
+  "detail": "Le numéro 7 est déjà utilisé dans cette classe."
+ },
+ {
+  "id": "S02",
+  "label": "Doublon de nom (variantes arabes/espaces) refusé",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "id": "S03",
+  "label": "Injection HTML/JS neutralisée (texte affiché littéralement)",
+  "ok": true,
+  "detail": "script exécuté=None, balises injectées=0"
+ },
+ {
+  "id": "S04",
+  "label": "Retrait d’un élève = suppression douce (donnée conservée, restaurable)",
+  "ok": true,
+  "detail": "[True]"
+ },
+ {
+  "id": "S05",
+  "label": "Réimport du même fichier : doublons détectés, rien d’ajouté",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "id": "S06",
+  "label": "Import CSV (BOM, « ; », guillemets, arabe, accents)",
+  "ok": true,
+  "detail": "[[1, 'Élève, Premier'], [2, 'سلمى الهروي'], [3, 'Jean-Luc Dupont']]"
+ },
+ {
+  "id": "T03",
+  "label": "Marquer plusieurs élèves absents",
+  "ok": true,
+  "detail": "36 présent(s) · 3 absent(s) · non évalués : 36 · en cours : 0 · terminés : 0"
+ },
+ {
+  "id": "T04",
+  "label": "Les absents sont exclus de la liste de correction",
+  "ok": true,
+  "detail": "36 élèves listés"
+ },
+ {
+  "id": "T17",
+  "label": "Aucun nom visible en correction ni dans les présences (par défaut) ; l’API ne renvoie pas de nom",
+  "ok": true,
+  "detail": "fuites correction=0, présences=0, champs API=['correctionStatus', 'examId', 'id', 'number', 'presence', 'studentId', 'updatedAt']"
+ },
+ {
+  "id": "T13a",
+  "label": "États présent/absent/non évalué/en cours/terminé distincts, sans perte au changement de statut",
+  "ok": true,
+  "detail": "{\"midPresence\": \"absent\", \"midStatus\": \"termine\", \"inList\": false, \"backStatus\": \"termine\", \"sum\": {\"total\": 39, \"present\": 36, \"absent\": 3, \"non_evalue\": 34, \"en_cours\": 1, \"termine\": 1}, \"bad\": \"Statut de correction inconnu.\"}"
+ },
+ {
+  "id": "T11",
+  "label": "Fermer et rouvrir : l’application reprend où elle en était",
+  "ok": true,
+  "detail": "absents=[5, 12, 30]"
+ },
+ {
+  "id": "T12",
+  "label": "Conservation exacte de toutes les données après réouverture",
+  "ok": true,
+  "detail": "classes=2, élèves=43, présences=5"
+ },
+ {
+  "id": "T14a",
+  "label": "Export complet : format, version, comptages, empreinte SHA-256",
+  "ok": true,
+  "detail": "{\"classes\": 2, \"students\": 43, \"identities\": 43, \"exams\": 1, \"attendance\": 5}"
+ },
+ {
+  "id": "T14b",
+  "label": "Sauvegarde altérée refusée (contrôle d’empreinte)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "id": "T14c",
+  "label": "Restauration : état identique à l’export, confirmation par saisie, instantané de sécurité créé",
+  "ok": true,
+  "detail": "classes avant restauration=0"
+ },
+ {
+  "id": "T15",
+  "label": "Fonctionnement hors ligne (rechargement, modification, export, import Excel)",
+  "ok": true,
+  "detail": "service worker actif=True, export hors ligne ok=True, import xlsx hors ligne ok=True"
+ },
+ {
+  "id": "T16",
+  "label": "Interface téléphone 375 px : pas de défilement horizontal, cibles tactiles ≥ 44 px, saisie tactile",
+  "ok": true,
+  "detail": "débordements=(0, 0, 0), cibles trop petites=0"
+ },
+ {
+  "id": "E02",
+  "label": "L’application fonctionne sous la Content-Security-Policy stricte (aucun script inline, aucun eval)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "id": "E01",
+  "label": "Aucune erreur JavaScript pendant l’ensemble des tests",
+  "ok": true,
+  "detail": "Error: Le numéro 7 est déjà utilisé dans cette classe.\n    at assertNoDuplicate (http://localhost:8765/js/store.js:59:36)\n    at async Module.addStudent (http://localhost:8765/js/store.js:67:3)\n    at async HTMLFormElement.onsubmit (http://localhost:8765/js/main.js:117:82); Error: Un élève portant ce nom existe déjà (n° 37).\n    at assertNoDuplicate (http://localhost:8765/js/store.js:60:46)\n    at async Module.addStudent (http://localhost:8765/js/store.js:67:3)\n    at async HTMLFormElement.onsubmit (http://localhost:8765/js/main.js:117:82)"
+ }
+]

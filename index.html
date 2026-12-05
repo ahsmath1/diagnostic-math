@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="theme-color" content="#1f4e79">
+<title>Diagnostic &amp; Remédiation Maths</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <h1>Diagnostic &amp; Remédiation Maths</h1>
+  <nav id="nav" aria-label="Navigation principale">
+    <a href="#/classes">Classes</a>
+    <a href="#/sauvegarde">Sauvegarde</a>
+  </nav>
+  <span id="save-state" class="muted" aria-live="polite">Prêt</span>
+</header>
+<main id="app" aria-live="polite"><p>Chargement…</p></main>
+<div id="toasts" aria-live="assertive"></div>
+<noscript>Cette application nécessite JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
