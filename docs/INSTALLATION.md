@@ -1,18 +1,21 @@
 # Guide d'installation
 
-L'application est un dossier de fichiers statiques : aucune compilation, aucun serveur de base de données.
+Dossier de fichiers statiques : aucune compilation, aucun serveur de base de données.
 
 ## Essai rapide (ordinateur)
 1. Décompressez le ZIP.
-2. Dans le dossier, lancez un serveur local : `python3 -m http.server 8765` (ou `npx serve`).
+2. Dans le dossier : `python3 -m http.server 8765` (ou `npx serve`).
 3. Ouvrez `http://localhost:8765/` dans Chrome, Edge ou Firefox.
 
-> Ouvrir `index.html` par double-clic (`file://`) ne fonctionne pas : les modules JavaScript et le service worker exigent http(s).
+> Le double-clic sur `index.html` (`file://`) ne fonctionne pas : modules JavaScript et service worker exigent http(s).
 
-## Installation sur téléphone / usage hors ligne
-Hébergez le dossier en HTTPS (GitHub Pages, Netlify, etc.), ouvrez l'adresse une première fois en ligne, puis « Ajouter à l'écran d'accueil » (ou « Installer l'application »). Après ce premier chargement, tout fonctionne sans connexion.
+## Téléphone / hors ligne
+Hébergez le dossier en HTTPS (GitHub Pages, Netlify…), ouvrez l'adresse une fois en ligne, puis « Ajouter à l'écran d'accueil ». Ensuite tout fonctionne sans connexion, y compris le chargement de la grille pilote.
+
+## Mise à jour depuis le LOT 1
+Remplacez les fichiers puis rechargez la page **deux fois**. La base de données passe automatiquement en version 2 sans perte (testé). Une sauvegarde du LOT 1 se restaure dans le LOT 2.
 
 ## Important
-- Les données sont stockées **dans le navigateur de l'appareil** (IndexedDB). Elles ne sont envoyées nulle part.
+- Les données restent **dans le navigateur de l'appareil** (IndexedDB) et ne sont envoyées nulle part.
 - Elles sont propres à chaque navigateur et à chaque adresse : exportez régulièrement une sauvegarde (menu Sauvegarde).
-- Lors d'une mise à jour, changez la constante `CACHE` dans `sw.js` pour forcer le rafraîchissement du cache.
+- À chaque nouvelle version, changez la constante `CACHE` de `sw.js`.

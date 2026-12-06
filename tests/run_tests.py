@@ -15,7 +15,7 @@ def record(tid, label, ok, detail=''):
 def js(page, code, *args):
     return page.evaluate(code, *args) if args else page.evaluate(code)
 
-LIST_JS = """async (cid) => { const S = await import('./js/store.js'); return await S.listStudentsWithIdentity(cid); }"""
+LIST_JS = """async (cid) => { const S = ({...await import('./js/store.js'), ...await import('./js/roster.js')}); return await S.listStudentsWithIdentity(cid); }"""
 
 with sync_playwright() as p:
     browser = p.chromium.launch()
@@ -66,7 +66,7 @@ with sync_playwright() as p:
     page.once('dialog', lambda d: None)
     page.click('#students-table tbody tr[data-number="40"] button.danger'); page.wait_for_selector('dialog[open]'); page.click('dialog[open] button.danger')
     page.wait_for_function("!document.querySelector('#students-table tbody tr[data-number=\"40\"]')")
-    soft = js(page, """async (cid) => { const S = await import('./js/store.js'); return (await S.listStudents(cid,{includeDeleted:true})).filter(s=>s.number===40).map(s=>!!s.deletedAt); }""", cid)
+    soft = js(page, """async (cid) => { const S = ({...await import('./js/store.js'), ...await import('./js/roster.js')}); return (await S.listStudents(cid,{includeDeleted:true})).filter(s=>s.number===40).map(s=>!!s.deletedAt); }""", cid)
     record('S04', 'Retrait d’un élève = suppression douce (donnée conservée, restaurable)', soft == [True], str(soft))
     page.click('summary:has-text("Corbeille")'); page.click('details button:has-text("Restaurer")')
     page.wait_for_selector('#students-table tbody tr[data-number="40"]')
@@ -90,8 +90,8 @@ with sync_playwright() as p:
     page.goto(BASE + f'#/classe/{cid}'); page.wait_for_function("document.querySelector('h2')?.textContent==='2AC' && document.querySelectorAll('#students-table tbody tr').length===39")
 
     # --- Contrôle + T03 absents ---
-    page.fill('#new-exam', 'Contrôle pilote 2AC'); page.click('#btn-add-exam'); page.wait_for_selector('#presence-grid .chip')
-    eid = page.url.split('/controle/')[1]
+    page.fill('#new-exam', 'Contrôle pilote 2AC'); page.click('#btn-add-exam'); page.wait_for_selector('#grid-view')
+    eid = page.url.split('/grille/')[1]; page.goto(BASE + f'#/controle/{eid}'); page.wait_for_selector('#presence-grid .chip')
     for n in (5, 12, 30):
         page.click(f'#presence-grid .chip[data-number="{n}"]')
         page.wait_for_selector(f'#presence-grid .chip[data-number="{n}"].absent')
@@ -110,11 +110,11 @@ with sync_playwright() as p:
     page.goto(BASE + f'#/controle/{eid}'); page.wait_for_selector('#presence-grid .chip')
     body_exam = page.inner_text('body')
     leak_exam = [n for n in names if n.strip() and n.split()[0] in body_exam]
-    api_keys = js(page, """async ([e,c]) => { const S = await import('./js/store.js'); const l = await S.correctionList(e,c); const a = await S.listAttendance(e,c); return [...new Set([...l,...a].flatMap(o=>Object.keys(o)))]; }""", [eid, cid])
+    api_keys = js(page, """async ([e,c]) => { const S = ({...await import('./js/store.js'), ...await import('./js/roster.js')}); const l = await S.correctionList(e,c); const a = await S.listAttendance(e,c); return [...new Set([...l,...a].flatMap(o=>Object.keys(o)))]; }""", [eid, cid])
     record('T17', 'Aucun nom visible en correction ni dans les présences (par défaut) ; l’API ne renvoie pas de nom', not leak_corr and not leak_exam and 'name' not in api_keys, f'fuites correction={len(leak_corr)}, présences={len(leak_exam)}, champs API={sorted(api_keys)}')
 
     # --- T13 (volet LOT 1) états distincts ---
-    st = js(page, """async ([e,c]) => { const S = await import('./js/store.js'); const l = await S.listAttendance(e,c);
+    st = js(page, """async ([e,c]) => { const S = ({...await import('./js/store.js'), ...await import('./js/roster.js')}); const l = await S.listAttendance(e,c);
       const id = n => l.find(x=>x.number===n).studentId;
       await S.setCorrectionStatus(e,id(1),'en_cours'); await S.setCorrectionStatus(e,id(2),'termine');
       await S.setPresence(e,id(2),'absent');           // absent : statut de correction conservé en base
@@ -153,9 +153,9 @@ with sync_playwright() as p:
     fp = tempfile.NamedTemporaryFile('w', suffix='.json', delete=False); fp.write('{"hello":1}'); fp.close()
     page.set_input_files('#file-restore', fp.name); page.wait_for_selector('.toast.err:has-text("pas une sauvegarde")', timeout=5000)
     # on détruit des données puis on restaure
-    js(page, """async () => { const S = await import('./js/store.js'); const D = await import('./js/db.js'); const cl = await S.listClasses(); for (const c of cl) await S.archiveClass(c.id);
+    js(page, """async () => { const S = ({...await import('./js/store.js'), ...await import('./js/roster.js')}); const D = await import('./js/db.js'); const cl = await S.listClasses(); for (const c of cl) await S.archiveClass(c.id);
        const st = await D.getAll('students'); for (const s of st.slice(0,10)) await S.deleteStudent(s.id); }""")
-    mid_state = js(page, "async () => { const S = await import('./js/store.js'); return (await S.listClasses()).length; }")
+    mid_state = js(page, "async () => { const S = ({...await import('./js/store.js'), ...await import('./js/roster.js')}); return (await S.listClasses()).length; }")
     page.set_input_files('#file-restore', path); page.wait_for_selector('dialog[open] input')
     page.fill('dialog[open] input', 'restaurer'); disabled_lower = page.locator('dialog[open] button.danger').is_disabled()
     page.fill('dialog[open] input', 'RESTAURER'); page.click('dialog[open] button.danger')
@@ -192,7 +192,7 @@ with sync_playwright() as p:
     mp.wait_for_function("document.querySelectorAll('#students-table tbody tr').length === 39")
     mp.screenshot(path=f'{HERE}/shot-classe-mobile.png')
     ov1 = mp.evaluate('document.documentElement.scrollWidth - window.innerWidth')
-    mp.fill('#new-exam', 'Contrôle mobile'); mp.click('#btn-add-exam'); mp.wait_for_selector('#presence-grid')
+    mp.fill('#new-exam', 'Contrôle mobile'); mp.click('#btn-add-exam'); mp.wait_for_selector('#grid-view'); mp.goto(BASE + '#/controle/' + mp.url.split('/grille/')[1]); mp.wait_for_selector('#presence-grid .chip')
     mp.tap('#presence-grid .chip[data-number="3"]'); mp.wait_for_selector('#presence-grid .chip[data-number="3"].absent')
     mp.screenshot(path=f'{HERE}/shot-presence-mobile.png')
     ov2 = mp.evaluate('document.documentElement.scrollWidth - window.innerWidth')

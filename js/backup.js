@@ -1,8 +1,8 @@
 // Export / import de sauvegarde avec empreinte SHA-256 et contrôle d'intégrité.
 import * as db from './db.js';
 import { sha256, now } from './util.js';
-export const APP_VERSION = '1.0.0-lot1';
-export const SCHEMA_VERSION = 1;
+export const APP_VERSION = '1.1.0-lot2';
+export const SCHEMA_VERSION = 2; // 2 : ajout des grilles versionnées (les sauvegardes v1 restent restaurables)
 export const FORMAT = 'diagnostic-maths-backup';
 
 export async function buildBackup() {
@@ -25,6 +25,18 @@ export function checkData(data) {
     if (!identities.has(s.id)) issues.push(`Élève n° ${s.number} : identité manquante`);
     if (!s.deletedAt) { const k = `${s.classId}#${s.number}`; if (numbers.has(k)) issues.push(`Numéro ${s.number} en double dans une classe`); numbers.set(k, 1); }
   }
+  const gk = new Set();
+  for (const g of data.grids || []) {
+    if (!exams.has(g.examId)) issues.push(`Grille ${g.id} : contrôle inconnu`);
+    const qs = new Set(g.exercises.flatMap(x => x.questions.map(q => q.id))), cs = new Set(g.competences.map(c => c.id));
+    const subs = new Set(g.exercises.flatMap(x => x.questions.flatMap(q => q.subQuestions.map(s => s.id))));
+    const all = [...g.exercises.map(x => x.id), ...qs, ...cs, ...subs, ...g.errors.map(e => e.id)];
+    if (new Set(all).size !== all.length) issues.push(`Grille ${g.id} : identifiants en double`);
+    for (const e of g.errors) { if (!qs.has(e.questionId)) issues.push(`Grille ${g.id} : erreur ${e.code} sans question valide`); if (e.competenceId && !cs.has(e.competenceId)) issues.push(`Grille ${g.id} : erreur ${e.code} avec compétence inconnue`); if (e.subQuestionId && !subs.has(e.subQuestionId)) issues.push(`Grille ${g.id} : erreur ${e.code} avec sous-question inconnue`); }
+    gk.add(g.id);
+  }
+  for (const e of data.exams || []) if ((data.grids || []).length && e.currentVersion && !gk.has(`${e.id}:v${e.currentVersion}`) && (data.grids || []).some(g => g.examId === e.id)) issues.push(`Contrôle « ${e.title} » : version courante introuvable`);
+  for (const a of data.attendance || []) for (const r of Object.values(a.answers || {})) if (!gk.has(`${a.examId}:v${r.gridVersion}`)) issues.push(`Correction ${a.id} : version de grille ${r.gridVersion} introuvable`);
   for (const i of data.identities || []) if (!students.has(i.studentId)) issues.push(`Identité orpheline ${i.studentId}`);
   for (const e of data.exams || []) if (!classes.has(e.classId)) issues.push(`Contrôle « ${e.title} » : classe inconnue`);
   for (const a of data.attendance || []) {

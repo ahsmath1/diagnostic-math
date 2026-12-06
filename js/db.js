@@ -1,7 +1,7 @@
 // Couche IndexedDB. Un seul magasin de vérité pour toute l'application.
 export const DB_NAME = 'diagnostic-maths';
-export const DB_VERSION = 1;
-export const STORES = ['classes', 'students', 'identities', 'exams', 'attendance', 'meta'];
+export const DB_VERSION = 2;
+export const STORES = ['classes', 'students', 'identities', 'exams', 'attendance', 'grids', 'meta'];
 let dbp = null;
 
 export function openDB() {
@@ -17,6 +17,8 @@ export function openDB() {
       if (!db.objectStoreNames.contains('identities')) db.createObjectStore('identities', { keyPath: 'studentId' });
       if (!db.objectStoreNames.contains('exams')) db.createObjectStore('exams', { keyPath: 'id' }).createIndex('classId', 'classId');
       if (!db.objectStoreNames.contains('attendance')) db.createObjectStore('attendance', { keyPath: 'id' }).createIndex('examId', 'examId');
+      // v2 (LOT 2) : une grille diagnostique par contrôle ET par version (instantanés immuables une fois figés).
+      if (!db.objectStoreNames.contains('grids')) db.createObjectStore('grids', { keyPath: 'id' }).createIndex('examId', 'examId');
       if (!db.objectStoreNames.contains('meta')) db.createObjectStore('meta', { keyPath: 'key' });
     };
     req.onsuccess = () => resolve(req.result);

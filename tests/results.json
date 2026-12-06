@@ -63,7 +63,7 @@
   "id": "T17",
   "label": "Aucun nom visible en correction ni dans les présences (par défaut) ; l’API ne renvoie pas de nom",
   "ok": true,
-  "detail": "fuites correction=0, présences=0, champs API=['correctionStatus', 'examId', 'id', 'number', 'presence', 'studentId', 'updatedAt']"
+  "detail": "fuites correction=0, présences=0, champs API=['answers', 'correctionStatus', 'examId', 'id', 'number', 'presence', 'studentId', 'updatedAt']"
  },
  {
   "id": "T13a",
@@ -87,7 +87,7 @@
   "id": "T14a",
   "label": "Export complet : format, version, comptages, empreinte SHA-256",
   "ok": true,
-  "detail": "{\"classes\": 2, \"students\": 43, \"identities\": 43, \"exams\": 1, \"attendance\": 5}"
+  "detail": "{\"classes\": 2, \"students\": 43, \"identities\": 43, \"exams\": 1, \"attendance\": 5, \"grids\": 1}"
  },
  {
   "id": "T14b",
@@ -123,6 +123,6 @@
   "id": "E01",
   "label": "Aucune erreur JavaScript pendant l’ensemble des tests",
   "ok": true,
-  "detail": "Error: Le numéro 7 est déjà utilisé dans cette classe.\n    at assertNoDuplicate (http://localhost:8765/js/store.js:59:36)\n    at async Module.addStudent (http://localhost:8765/js/store.js:67:3)\n    at async HTMLFormElement.onsubmit (http://localhost:8765/js/main.js:117:82); Error: Un élève portant ce nom existe déjà (n° 37).\n    at assertNoDuplicate (http://localhost:8765/js/store.js:60:46)\n    at async Module.addStudent (http://localhost:8765/js/store.js:67:3)\n    at async HTMLFormElement.onsubmit (http://localhost:8765/js/main.js:117:82)"
+  "detail": "Error: Le numéro 7 est déjà utilisé dans cette classe.\n    at assertNoDuplicate (http://localhost:8765/js/roster.js:43:36)\n    at async Module.addStudent (http://localhost:8765/js/roster.js:51:3)\n    at async HTMLFormElement.onsubmit (http://localhost:8765/js/main.js:113:82); Error: Un élève portant ce nom existe déjà (n° 37).\n    at assertNoDuplicate (http://localhost:8765/js/roster.js:44:46)\n    at async Module.addStudent (http://localhost:8765/js/roster.js:51:3)\n    at async HTMLFormElement.onsubmit (http://localhost:8765/js/main.js:113:82)"
  }
 ]

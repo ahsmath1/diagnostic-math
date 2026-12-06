@@ -1,0 +1,1040 @@
+{
+ "format": "diagnostic-maths-grid",
+ "schemaVersion": 1,
+ "title": "Contrôle pilote 2AC",
+ "competences": [
+  {
+   "ref": "frac",
+   "code": "",
+   "name": "Fractions",
+   "description": ""
+  },
+  {
+   "ref": "pui",
+   "code": "",
+   "name": "Puissances",
+   "description": ""
+  },
+  {
+   "ref": "prod",
+   "code": "",
+   "name": "Produits de puissances",
+   "description": ""
+  },
+  {
+   "ref": "rac",
+   "code": "",
+   "name": "Racine carrée",
+   "description": ""
+  },
+  {
+   "ref": "eq",
+   "code": "",
+   "name": "Équation",
+   "description": ""
+  },
+  {
+   "ref": "deg",
+   "code": "",
+   "name": "Degré du polynôme",
+   "description": ""
+  },
+  {
+   "ref": "red",
+   "code": "",
+   "name": "Réduction",
+   "description": ""
+  },
+  {
+   "ref": "add",
+   "code": "",
+   "name": "Addition",
+   "description": ""
+  },
+  {
+   "ref": "mul",
+   "code": "",
+   "name": "Multiplication",
+   "description": ""
+  },
+  {
+   "ref": "dev",
+   "code": "",
+   "name": "Développement",
+   "description": ""
+  },
+  {
+   "ref": "trad",
+   "code": "",
+   "name": "Traduction d'une situation",
+   "description": ""
+  },
+  {
+   "ref": "inc",
+   "code": "",
+   "name": "Calcul d'une inconnue",
+   "description": ""
+  },
+  {
+   "ref": "sys",
+   "code": "",
+   "name": "Traduction en système",
+   "description": ""
+  }
+ ],
+ "exercises": [
+  {
+   "ref": "Exercice 1 — Fractions",
+   "title": "Exercice 1 — Fractions",
+   "points": 2,
+   "statement": "",
+   "questions": [
+    {
+     "ref": "q1",
+     "label": "Q1",
+     "statement": "Cocher la bonne réponse dans les deux cas suivants. Amina a préparé une tarte et en a offert 1/3 à sa voisine Karima. Karima a mangé 2/5 de la part qu'elle a reçue. La fraction de la tarte mangée par Karima est égale à : ☐ 1/3 + 2/5   ☐ −1/3 + 2/5   ☐ 1/3 × 2/5   ☐ 1/3 × 5/2",
+     "points": 2,
+     "competenceRefs": [
+      "frac"
+     ],
+     "toVerify": true,
+     "verifyNote": "L'énoncé annonce « deux cas » mais un seul est visible dans le scan : à vérifier.",
+     "subQuestions": []
+    }
+   ]
+  },
+  {
+   "ref": "Exercice 2 — Puissances, racine carrée, équation",
+   "title": "Exercice 2 — Puissances, racine carrée, équation",
+   "points": 9,
+   "statement": "",
+   "questions": [
+    {
+     "ref": "q2a",
+     "label": "A",
+     "statement": "Calculer les puissances suivantes :",
+     "points": 5,
+     "competenceRefs": [
+      "pui"
+     ],
+     "toVerify": false,
+     "verifyNote": "",
+     "subQuestions": [
+      {
+       "ref": "q2aa",
+       "label": "a",
+       "statement": "3⁴",
+       "toVerify": false,
+       "verifyNote": ""
+      },
+      {
+       "ref": "q2ab",
+       "label": "b",
+       "statement": "(−4)³",
+       "toVerify": false,
+       "verifyNote": ""
+      },
+      {
+       "ref": "q2ac",
+       "label": "c",
+       "statement": "(−1,2)²",
+       "toVerify": false,
+       "verifyNote": ""
+      },
+      {
+       "ref": "q2ad",
+       "label": "d",
+       "statement": "(1/2)⁴",
+       "toVerify": false,
+       "verifyNote": ""
+      },
+      {
+       "ref": "q2ae",
+       "label": "e",
+       "statement": "(−3/4)³",
+       "toVerify": false,
+       "verifyNote": ""
+      }
+     ]
+    },
+    {
+     "ref": "q2b",
+     "label": "B",
+     "statement": "Écrire sous forme d'une puissance les produits suivants :",
+     "points": 2,
+     "competenceRefs": [
+      "prod"
+     ],
+     "toVerify": false,
+     "verifyNote": "",
+     "subQuestions": [
+      {
+       "ref": "q2ba",
+       "label": "a",
+       "statement": "[Expression partiellement masquée dans le scan — à saisir manuellement]",
+       "toVerify": true,
+       "verifyNote": "Expression partiellement masquée dans le scan : ne pas deviner, la saisir à la main."
+      },
+      {
+       "ref": "q2bb",
+       "label": "b",
+       "statement": "3 × 3 × 27",
+       "toVerify": false,
+       "verifyNote": ""
+      }
+     ]
+    },
+    {
+     "ref": "q2c",
+     "label": "C",
+     "statement": "Calculer la racine carrée : √169",
+     "points": 1,
+     "competenceRefs": [
+      "rac"
+     ],
+     "toVerify": false,
+     "verifyNote": "",
+     "subQuestions": []
+    },
+    {
+     "ref": "q2d",
+     "label": "D",
+     "statement": "Résoudre l'équation suivante : x² = 36",
+     "points": 1,
+     "competenceRefs": [
+      "eq"
+     ],
+     "toVerify": false,
+     "verifyNote": "",
+     "subQuestions": []
+    }
+   ]
+  },
+  {
+   "ref": "Exercice 3 — Polynômes",
+   "title": "Exercice 3 — Polynômes",
+   "points": 5,
+   "statement": "",
+   "questions": [
+    {
+     "ref": "q3a",
+     "label": "A",
+     "statement": "Déterminer le degré du polynôme suivant : 13x² − 8y + 5",
+     "points": 0.5,
+     "competenceRefs": [
+      "deg"
+     ],
+     "toVerify": false,
+     "verifyNote": "",
+     "subQuestions": []
+    },
+    {
+     "ref": "q3b",
+     "label": "B",
+     "statement": "Réduire le polynôme suivant : 12x + 6y − 4x − 11y + 3",
+     "points": 1,
+     "competenceRefs": [
+      "red"
+     ],
+     "toVerify": false,
+     "verifyNote": "",
+     "subQuestions": []
+    },
+    {
+     "ref": "q3c",
+     "label": "C",
+     "statement": "Effectuer l'addition suivante : (5y² + 2x) + (4y² − 7x)",
+     "points": 1,
+     "competenceRefs": [
+      "add"
+     ],
+     "toVerify": false,
+     "verifyNote": "",
+     "subQuestions": []
+    },
+    {
+     "ref": "q3d",
+     "label": "D",
+     "statement": "Effectuer la multiplication suivante : (3/5)x × (−4x)",
+     "points": 1,
+     "competenceRefs": [
+      "mul"
+     ],
+     "toVerify": false,
+     "verifyNote": "",
+     "subQuestions": []
+    },
+    {
+     "ref": "q3e",
+     "label": "E",
+     "statement": "Effectuer la multiplication suivante : (3x + 2)(2x + 1)",
+     "points": 1.5,
+     "competenceRefs": [
+      "dev"
+     ],
+     "toVerify": false,
+     "verifyNote": "",
+     "subQuestions": []
+    }
+   ]
+  },
+  {
+   "ref": "Exercice 4 — Mise en équation",
+   "title": "Exercice 4 — Mise en équation",
+   "points": 2,
+   "statement": "Nadia a des pièces de 2 DH et des pièces de 5 DH. La somme du double du nombre de pièces de 2 DH et du triple de celui des pièces de 5 DH est égale à 26. Soit x le nombre de pièces de 2 DH et y le nombre de pièces de 5 DH.",
+   "questions": [
+    {
+     "ref": "q4a",
+     "label": "A",
+     "statement": "Traduire cette situation par une équation du premier degré à deux inconnues.",
+     "points": 1,
+     "competenceRefs": [
+      "trad"
+     ],
+     "toVerify": false,
+     "verifyNote": "",
+     "subQuestions": []
+    },
+    {
+     "ref": "q4b",
+     "label": "B",
+     "statement": "Calculer la valeur de y pour x = 3 dans l'équation : 3x + 4y = 8",
+     "points": 1,
+     "competenceRefs": [
+      "inc"
+     ],
+     "toVerify": false,
+     "verifyNote": "",
+     "subQuestions": []
+    }
+   ]
+  },
+  {
+   "ref": "Exercice 5 — Système",
+   "title": "Exercice 5 — Système",
+   "points": 2,
+   "statement": "Dans une librairie, Youssef achète 3 cahiers et 2 stylos pour un total de 34 DH. Son amie Yasmine achète 5 cahiers et 1 stylo du même type pour 52 DH. Soit x le prix d'un cahier et y le prix d'un stylo.",
+   "questions": [
+    {
+     "ref": "q5a",
+     "label": "A",
+     "statement": "Traduire cette situation par un système de deux équations du 1er degré à deux inconnues.",
+     "points": 2,
+     "competenceRefs": [
+      "sys"
+     ],
+     "toVerify": false,
+     "verifyNote": "",
+     "subQuestions": []
+    }
+   ]
+  }
+ ],
+ "errors": [
+  {
+   "code": "F1",
+   "title": "F1 — à renseigner",
+   "description": "",
+   "questionRef": "q1",
+   "competenceRef": "frac",
+   "domain": "Fractions",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "F2",
+   "title": "F2 — à renseigner",
+   "description": "",
+   "questionRef": "q1",
+   "competenceRef": "frac",
+   "domain": "Fractions",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "F3",
+   "title": "F3 — à renseigner",
+   "description": "",
+   "questionRef": "q1",
+   "competenceRef": "frac",
+   "domain": "Fractions",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "F4",
+   "title": "F4 — à renseigner",
+   "description": "",
+   "questionRef": "q1",
+   "competenceRef": "frac",
+   "domain": "Fractions",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "F5",
+   "title": "F5 — à renseigner",
+   "description": "",
+   "questionRef": "q1",
+   "competenceRef": "frac",
+   "domain": "Fractions",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "F6",
+   "title": "F6 — à renseigner",
+   "description": "",
+   "questionRef": "q1",
+   "competenceRef": "frac",
+   "domain": "Fractions",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P1",
+   "title": "P1 — à renseigner",
+   "description": "",
+   "questionRef": "q2a",
+   "competenceRef": "pui",
+   "domain": "Puissances",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P2",
+   "title": "P2 — à renseigner",
+   "description": "",
+   "questionRef": "q2a",
+   "competenceRef": "pui",
+   "domain": "Puissances",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P3",
+   "title": "P3 — à renseigner",
+   "description": "",
+   "questionRef": "q2a",
+   "competenceRef": "pui",
+   "domain": "Puissances",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P4",
+   "title": "P4 — à renseigner",
+   "description": "",
+   "questionRef": "q2a",
+   "competenceRef": "pui",
+   "domain": "Puissances",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P5",
+   "title": "P5 — à renseigner",
+   "description": "",
+   "questionRef": "q2a",
+   "competenceRef": "pui",
+   "domain": "Puissances",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P6",
+   "title": "P6 — à renseigner",
+   "description": "",
+   "questionRef": "q2a",
+   "competenceRef": "pui",
+   "domain": "Puissances",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P7",
+   "title": "P7 — à renseigner",
+   "description": "",
+   "questionRef": "q2a",
+   "competenceRef": "pui",
+   "domain": "Puissances",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P8",
+   "title": "P8 — à renseigner",
+   "description": "",
+   "questionRef": "q2b",
+   "competenceRef": "prod",
+   "domain": "Produits de puissances",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P9",
+   "title": "P9 — à renseigner",
+   "description": "",
+   "questionRef": "q2b",
+   "competenceRef": "prod",
+   "domain": "Produits de puissances",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P10",
+   "title": "P10 — à renseigner",
+   "description": "",
+   "questionRef": "q2b",
+   "competenceRef": "prod",
+   "domain": "Produits de puissances",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P11",
+   "title": "P11 — à renseigner",
+   "description": "",
+   "questionRef": "q2b",
+   "competenceRef": "prod",
+   "domain": "Produits de puissances",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P12",
+   "title": "P12 — à renseigner",
+   "description": "",
+   "questionRef": "q2b",
+   "competenceRef": "prod",
+   "domain": "Produits de puissances",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P13",
+   "title": "P13 — à renseigner",
+   "description": "",
+   "questionRef": "q2c",
+   "competenceRef": "rac",
+   "domain": "Racine carrée",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P14",
+   "title": "P14 — à renseigner",
+   "description": "",
+   "questionRef": "q2c",
+   "competenceRef": "rac",
+   "domain": "Racine carrée",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P15",
+   "title": "P15 — à renseigner",
+   "description": "",
+   "questionRef": "q2c",
+   "competenceRef": "rac",
+   "domain": "Racine carrée",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P16",
+   "title": "P16 — à renseigner",
+   "description": "",
+   "questionRef": "q2d",
+   "competenceRef": "eq",
+   "domain": "Équation",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P17",
+   "title": "P17 — à renseigner",
+   "description": "",
+   "questionRef": "q2d",
+   "competenceRef": "eq",
+   "domain": "Équation",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P18",
+   "title": "P18 — à renseigner",
+   "description": "",
+   "questionRef": "q2d",
+   "competenceRef": "eq",
+   "domain": "Équation",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "P19",
+   "title": "P19 — à renseigner",
+   "description": "",
+   "questionRef": "q2d",
+   "competenceRef": "eq",
+   "domain": "Équation",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C1",
+   "title": "C1 — à renseigner",
+   "description": "",
+   "questionRef": "q3a",
+   "competenceRef": "deg",
+   "domain": "Degré du polynôme",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C2",
+   "title": "C2 — à renseigner",
+   "description": "",
+   "questionRef": "q3a",
+   "competenceRef": "deg",
+   "domain": "Degré du polynôme",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C3",
+   "title": "C3 — à renseigner",
+   "description": "",
+   "questionRef": "q3a",
+   "competenceRef": "deg",
+   "domain": "Degré du polynôme",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C4",
+   "title": "C4 — à renseigner",
+   "description": "",
+   "questionRef": "q3b",
+   "competenceRef": "red",
+   "domain": "Réduction",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C5",
+   "title": "C5 — à renseigner",
+   "description": "",
+   "questionRef": "q3b",
+   "competenceRef": "red",
+   "domain": "Réduction",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C6",
+   "title": "C6 — à renseigner",
+   "description": "",
+   "questionRef": "q3b",
+   "competenceRef": "red",
+   "domain": "Réduction",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C7",
+   "title": "C7 — à renseigner",
+   "description": "",
+   "questionRef": "q3b",
+   "competenceRef": "red",
+   "domain": "Réduction",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C8",
+   "title": "C8 — à renseigner",
+   "description": "",
+   "questionRef": "q3b",
+   "competenceRef": "red",
+   "domain": "Réduction",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C9",
+   "title": "C9 — à renseigner",
+   "description": "",
+   "questionRef": "q3c",
+   "competenceRef": "add",
+   "domain": "Addition",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C10",
+   "title": "C10 — à renseigner",
+   "description": "",
+   "questionRef": "q3c",
+   "competenceRef": "add",
+   "domain": "Addition",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C11",
+   "title": "C11 — à renseigner",
+   "description": "",
+   "questionRef": "q3c",
+   "competenceRef": "add",
+   "domain": "Addition",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C12",
+   "title": "C12 — à renseigner",
+   "description": "",
+   "questionRef": "q3c",
+   "competenceRef": "add",
+   "domain": "Addition",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C13",
+   "title": "C13 — à renseigner",
+   "description": "",
+   "questionRef": "q3d",
+   "competenceRef": "mul",
+   "domain": "Multiplication",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C14",
+   "title": "C14 — à renseigner",
+   "description": "",
+   "questionRef": "q3d",
+   "competenceRef": "mul",
+   "domain": "Multiplication",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C15",
+   "title": "C15 — à renseigner",
+   "description": "",
+   "questionRef": "q3d",
+   "competenceRef": "mul",
+   "domain": "Multiplication",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C16",
+   "title": "C16 — à renseigner",
+   "description": "",
+   "questionRef": "q3d",
+   "competenceRef": "mul",
+   "domain": "Multiplication",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C17",
+   "title": "C17 — à renseigner",
+   "description": "",
+   "questionRef": "q3e",
+   "competenceRef": "dev",
+   "domain": "Développement",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C18",
+   "title": "C18 — à renseigner",
+   "description": "",
+   "questionRef": "q3e",
+   "competenceRef": "dev",
+   "domain": "Développement",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C19",
+   "title": "C19 — à renseigner",
+   "description": "",
+   "questionRef": "q3e",
+   "competenceRef": "dev",
+   "domain": "Développement",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C20",
+   "title": "C20 — à renseigner",
+   "description": "",
+   "questionRef": "q3e",
+   "competenceRef": "dev",
+   "domain": "Développement",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "C21",
+   "title": "C21 — à renseigner",
+   "description": "",
+   "questionRef": "q3e",
+   "competenceRef": "dev",
+   "domain": "Développement",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "EQ1",
+   "title": "EQ1 — à renseigner",
+   "description": "",
+   "questionRef": "q4a",
+   "competenceRef": "trad",
+   "domain": "Traduction d'une situation",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "EQ2",
+   "title": "EQ2 — à renseigner",
+   "description": "",
+   "questionRef": "q4a",
+   "competenceRef": "trad",
+   "domain": "Traduction d'une situation",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "EQ3",
+   "title": "EQ3 — à renseigner",
+   "description": "",
+   "questionRef": "q4a",
+   "competenceRef": "trad",
+   "domain": "Traduction d'une situation",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "EQ4",
+   "title": "EQ4 — à renseigner",
+   "description": "",
+   "questionRef": "q4a",
+   "competenceRef": "trad",
+   "domain": "Traduction d'une situation",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "EQ5",
+   "title": "EQ5 — à renseigner",
+   "description": "",
+   "questionRef": "q4a",
+   "competenceRef": "trad",
+   "domain": "Traduction d'une situation",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "EQ6",
+   "title": "EQ6 — à renseigner",
+   "description": "",
+   "questionRef": "q4a",
+   "competenceRef": "trad",
+   "domain": "Traduction d'une situation",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "EQ7",
+   "title": "EQ7 — à renseigner",
+   "description": "",
+   "questionRef": "q4b",
+   "competenceRef": "inc",
+   "domain": "Calcul d'une inconnue",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "EQ8",
+   "title": "EQ8 — à renseigner",
+   "description": "",
+   "questionRef": "q4b",
+   "competenceRef": "inc",
+   "domain": "Calcul d'une inconnue",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "EQ9",
+   "title": "EQ9 — à renseigner",
+   "description": "",
+   "questionRef": "q4b",
+   "competenceRef": "inc",
+   "domain": "Calcul d'une inconnue",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "EQ10",
+   "title": "EQ10 — à renseigner",
+   "description": "",
+   "questionRef": "q4b",
+   "competenceRef": "inc",
+   "domain": "Calcul d'une inconnue",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "EQ11",
+   "title": "EQ11 — à renseigner",
+   "description": "",
+   "questionRef": "q4b",
+   "competenceRef": "inc",
+   "domain": "Calcul d'une inconnue",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "S1",
+   "title": "S1 — à renseigner",
+   "description": "",
+   "questionRef": "q5a",
+   "competenceRef": "sys",
+   "domain": "Traduction en système",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "S2",
+   "title": "S2 — à renseigner",
+   "description": "",
+   "questionRef": "q5a",
+   "competenceRef": "sys",
+   "domain": "Traduction en système",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "S3",
+   "title": "S3 — à renseigner",
+   "description": "",
+   "questionRef": "q5a",
+   "competenceRef": "sys",
+   "domain": "Traduction en système",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "S4",
+   "title": "S4 — à renseigner",
+   "description": "",
+   "questionRef": "q5a",
+   "competenceRef": "sys",
+   "domain": "Traduction en système",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "S5",
+   "title": "S5 — à renseigner",
+   "description": "",
+   "questionRef": "q5a",
+   "competenceRef": "sys",
+   "domain": "Traduction en système",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "S6",
+   "title": "S6 — à renseigner",
+   "description": "",
+   "questionRef": "q5a",
+   "competenceRef": "sys",
+   "domain": "Traduction en système",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  },
+  {
+   "code": "S7",
+   "title": "S7 — à renseigner",
+   "description": "",
+   "questionRef": "q5a",
+   "competenceRef": "sys",
+   "domain": "Traduction en système",
+   "qualification": "a_confirmer",
+   "origin": "anticipee",
+   "placeholder": true
+  }
+ ]
+}

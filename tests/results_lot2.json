@@ -1,0 +1,188 @@
+[
+ {
+  "id": "T05",
+  "label": "Chargement de la grille pilote 2AC depuis l’application (5 exercices, 13 questions, 7 sous-questions, 13 compétences, 64 erreurs F1–F6, P1–P19, C1–C21, EQ1–EQ11, S1–S7)",
+  "ok": true,
+  "detail": "Version 1 · 5 exercice(s) · 13 question(s) · 7 sous-question(s) · 13 compétence(s) · 64 erreur(s) · 20 pt"
+ },
+ {
+  "id": "T05b",
+  "label": "Expression masquée (Ex.2 B, 1re expression) NON inventée : signalée « à vérifier », éditable",
+  "ok": true,
+  "detail": "[Expression partiellement masquée dans le scan — à saisir manuellement]"
+ },
+ {
+  "id": "S10",
+  "label": "Grille non figée dans le code source (aucun code d’erreur ni énoncé du pilote dans js/*.js ; données dans data/*.json)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "id": "S11",
+  "label": "Modules de correction/grille sans accès aux noms : aucun import de roster.js / identities.js ; aucune fonction exportée renvoyant un nom",
+  "ok": true,
+  "detail": "imports interdits={}"
+ },
+ {
+  "id": "T06",
+  "label": "Ajout puis modification d’une erreur depuis l’interface (identifiant stable conservé)",
+  "ok": true,
+  "detail": "lignes 64→65"
+ },
+ {
+  "id": "Q01",
+  "label": "Qualification : individuelle, groupée (3 erreurs d’un coup), défaut « À confirmer », 3 valeurs distinctes",
+  "ok": true,
+  "detail": "{\"F1\": \"difficulte_maitrise\", \"F2\": \"difficulte_maitrise\", \"F3\": \"difficulte_maitrise\", \"F4\": \"a_confirmer\", \"P1\": \"ponctuelle\", \"P2\": \"a_confirmer\"}"
+ },
+ {
+  "id": "Q02",
+  "label": "Suggestion automatique (IA) sans effet tant que l’enseignant ne la valide pas",
+  "ok": true,
+  "detail": "avant=a_confirmer, après validation=ponctuelle"
+ },
+ {
+  "id": "Q03",
+  "label": "Filtres de la banque (exercice, qualification)",
+  "ok": true,
+  "detail": "20 erreur(s) affichée(s) sur 65 | 4 erreur(s) affichée(s) sur 65"
+ },
+ {
+  "id": "I01",
+  "label": "Import CSV de la banque d’erreurs : lignes valides ajoutées, lignes invalides rejetées avec motif",
+  "ok": true,
+  "detail": "2 erreur(s) importée(s), 2 rejetée(s) : ligne 4 (question « 9.9 » introuvable) ; ligne 5 (compétence « Inexistante » inconnue)"
+ },
+ {
+  "id": "M01",
+  "label": "Export → import d’un modèle : structure identique ; modèle incohérent refusé ; duplication = structure seule",
+  "ok": true,
+  "detail": "copie: 67 erreurs; refus: Modèle incohérent : question « inexistante » inconnu(e)."
+ },
+ {
+  "id": "T18",
+  "label": "Contrôle de structure différente (2 exercices, 3 questions, 1 sous-question, créé depuis l’interface) sans toucher au code",
+  "ok": true,
+  "detail": "Version 1 · 2 exercice(s) · 3 question(s) · 1 sous-question(s) · 3 compétence(s) · 3 erreur(s) · 20 pt"
+ },
+ {
+  "id": "T18b",
+  "label": "Contrôle 3AC avec EXACTEMENT 3 compétences, chacune reliée à ses questions et erreurs",
+  "ok": true,
+  "detail": "Version 1 · 2 exercice(s) · 3 question(s) · 1 sous-question(s) · 3 compétence(s) · 3 erreur(s) · 20 pt"
+ },
+ {
+  "id": "T18c",
+  "label": "Cas limites : contrôle à 1 question puis 30 compétences (nombre libre)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "id": "V01",
+  "label": "Première correction : version 1 figée ; réponses refusées si erreur inconnue, question non traitée avec erreur, ou élève absent",
+  "ok": true,
+  "detail": "[\"Erreur inconnue dans la grille courante.\", \"Une question non traitée / non évaluée ne peut pas porter d’erreur.\", \"Élève absent : aucune erreur ne peut lui être attribuée.\"]"
+ },
+ {
+  "id": "V02",
+  "label": "Modification après usage (interface + 5 opérations structurelles) : UNE seule nouvelle version (v2), v1 intacte octet pour octet",
+  "ok": true,
+  "detail": "versions=[[2, True, False], [1, False, True]]"
+ },
+ {
+  "id": "V03",
+  "label": "Toutes les corrections historiques conservées à l’identique après modification de la grille",
+  "ok": true,
+  "detail": "4 réponses"
+ },
+ {
+  "id": "V04",
+  "label": "Chaque erreur d’une ancienne correction reste retrouvable : libellé d’origine intact ; renommée / déplacée / fusionnée / supprimée résolues correctement",
+  "ok": true,
+  "detail": "{\"P1\": {\"orig\": \"P1 — à renseigner\", \"cur\": \"P1 — base négative : signe oublié\", \"merged\": false, \"exists\": true, \"q\": \"753498f9-367d-4580-928d-df9cb09f442f\"}, \"P2\": {\"orig\": \"P2 — à renseigner\", \"cur\": \"P2 — à renseigner\", \"merged\": false, \"exists\": true, \"q\": \"e8a3c620-cdac-444c-8e79-8eaa9f011dc5\""
+ },
+ {
+  "id": "V05",
+  "label": "Nouvelle correction après v2 → rattachée à v2 et la fige ; modification suivante → v3 ; erreur supprimée refusée dans la grille courante",
+  "ok": true,
+  "detail": "[[3, True, False], [2, False, True], [1, False, True]] | Erreur inconnue dans la grille courante."
+ },
+ {
+  "id": "V06",
+  "label": "Contrôle d’intégrité global (grilles, références, versions des corrections) sans anomalie",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "id": "V07",
+  "label": "Écran Versions : historique (3 versions), journal des modifications et différences",
+  "ok": true,
+  "detail": "3 versions"
+ },
+ {
+  "id": "P01",
+  "label": "Fermer / rouvrir : grilles, versions et corrections conservées à l’identique",
+  "ok": true,
+  "detail": "grilles=7"
+ },
+ {
+  "id": "B01",
+  "label": "Export/restauration : grilles versionnées et corrections restaurées à l’identique (schéma v2)",
+  "ok": true,
+  "detail": "{\"classes\": 2, \"students\": 39, \"identities\": 39, \"exams\": 5, \"attendance\": 6, \"grids\": 7}"
+ },
+ {
+  "id": "B02",
+  "label": "Sauvegarde altérée ou incohérente (référence cassée dans une grille) refusée",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "id": "N01",
+  "label": "Noms : visibles seulement sur demande dans les présences ; masqués dès qu’on quitte l’écran (grille, classes, correction) ; aucun bouton dans la correction",
+  "ok": true,
+  "detail": "affiché sur demande=True, sur grille=0, après retour=0, après classes=0, en correction=0, bouton en correction=0, libellé=Afficher les noms (présences)"
+ },
+ {
+  "id": "C01",
+  "label": "Primitives de chiffrement préparées (AES-GCM + PBKDF2) : aller-retour exact ; mauvais code, mauvais élève, donnée altérée refusés",
+  "ok": true,
+  "detail": "{\"ok\": \"ايت بجغي  فاطمة الزهراء\", \"plainInCt\": false, \"wrongKey\": \"refusé\", \"wrongAad\": \"refusé\", \"tamper\": \"refusé\"}"
+ },
+ {
+  "id": "T15b",
+  "label": "Hors ligne : rechargement de la grille, ajout d’une erreur, chargement de la grille pilote (64 erreurs)",
+  "ok": true,
+  "detail": "SW actif=True"
+ },
+ {
+  "id": "T16b",
+  "label": "Grille sur téléphone 375 px : 4 onglets sans défilement horizontal de la page, cibles principales ≥ 44 px, formulaire contenu dans l’écran",
+  "ok": true,
+  "detail": "débordements={'structure': 0, 'competences': 0, 'erreurs': 0, 'versions': 0}, petites cibles={'structure': 0, 'competences': 0, 'erreurs': 0, 'versions': 0}"
+ },
+ {
+  "id": "E02b",
+  "label": "Grille et formulaires fonctionnent sous la CSP stricte (aucun script inline ni eval)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "id": "E01",
+  "label": "Aucune erreur JavaScript inattendue pendant les tests",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "id": "G01",
+  "label": "Migration d’une base LOT 1 (v1) vers LOT 2 (v2) : données intactes, nouveau magasin créé, contrôle ancien doté d’une grille vide",
+  "ok": true,
+  "detail": "1→2 {'classes': 1, 'students': 39, 'ident': 39, 'exams': 1, 'att': 1, 'abs': 1}"
+ },
+ {
+  "id": "G02",
+  "label": "Une sauvegarde du LOT 1 (schéma v1) se restaure dans le LOT 2 ; la grille manquante est recréée à l’ouverture",
+  "ok": true,
+  "detail": "{\"classes\": 1, \"students\": 39, \"grids\": 0, \"integ\": []}"
+ }
+]
