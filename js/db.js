@@ -52,6 +52,17 @@ export async function batch(ops) {
   });
 }
 export const put = (store, val) => batch([['put', store, val]]);
+/** Lecture-modification-écriture dans UNE transaction : deux enregistrements simultanés ne peuvent plus s'écraser (même entre deux onglets). */
+export async function rmw(store, key, fn) {
+  const db = await openDB();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction(store, 'readwrite'), os = tx.objectStore(store); let out;
+    const g = os.get(key);
+    g.onsuccess = () => { try { out = fn(g.result); os.put(out); } catch (e) { reject(e); try { tx.abort(); } catch { /* déjà annulée */ } } };
+    tx.oncomplete = () => resolve(out); tx.onerror = () => reject(tx.error);
+    tx.onabort = () => reject(tx.error || new Error('Transaction annulée'));
+  });
+}
 
 /** Remplacement complet (restauration) dans UNE transaction : tout ou rien. */
 export async function replaceAll(data) {

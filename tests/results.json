@@ -123,6 +123,6 @@
   "id": "E01",
   "label": "Aucune erreur JavaScript pendant l’ensemble des tests",
   "ok": true,
-  "detail": "Error: Le numéro 7 est déjà utilisé dans cette classe.\n    at assertNoDuplicate (http://localhost:8765/js/roster.js:43:36)\n    at async Module.addStudent (http://localhost:8765/js/roster.js:51:3)\n    at async HTMLFormElement.onsubmit (http://localhost:8765/js/main.js:113:82); Error: Un élève portant ce nom existe déjà (n° 37).\n    at assertNoDuplicate (http://localhost:8765/js/roster.js:44:46)\n    at async Module.addStudent (http://localhost:8765/js/roster.js:51:3)\n    at async HTMLFormElement.onsubmit (http://localhost:8765/js/main.js:113:82)"
+  "detail": "Error: Le numéro 7 est déjà utilisé dans cette classe.\n    at assertNoDuplicate (http://localhost:8765/js/roster.js:43:36)\n    at async Module.addStudent (http://localhost:8765/js/roster.js:51:3)\n    at async HTMLFormElement.onsubmit (http://localhost:8765/js/main.js:115:82); Error: Un élève portant ce nom existe déjà (n° 37).\n    at assertNoDuplicate (http://localhost:8765/js/roster.js:44:46)\n    at async Module.addStudent (http://localhost:8765/js/roster.js:51:3)\n    at async HTMLFormElement.onsubmit (http://localhost:8765/js/main.js:115:82)"
  }
 ]

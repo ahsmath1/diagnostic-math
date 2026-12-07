@@ -8,6 +8,7 @@ import * as db from './db.js';
 import { uid, now, normalizeName } from './util.js';
 import { changed } from './events.js';
 import { parseCsv } from './importer.js';
+import { makeResolver } from './analysis.js';
 
 export const QUALIF = { PONCTUELLE: 'ponctuelle', DIFFICULTE: 'difficulte_maitrise', A_CONFIRMER: 'a_confirmer' };
 export const QUALIF_LABELS = { ponctuelle: 'Erreur ponctuelle', difficulte_maitrise: 'Difficulté de maîtrise', a_confirmer: 'À confirmer' };
@@ -146,14 +147,13 @@ export const suggestQualification = (examId, id, qualification, source = 'ia') =
 export const acceptSuggestion = (examId, id) => mutate(examId, 'suggestion acceptée', g => { const e = g.errors.find(x => x.id === id); if (!e?.suggestion) throw new Error('Aucune suggestion.'); e.qualification = e.suggestion.qualification; e.suggestion = null; return e.code; });
 export const rejectSuggestion = (examId, id) => mutate(examId, 'suggestion refusée', g => { const e = g.errors.find(x => x.id === id); if (e) e.suggestion = null; });
 
-/** Retrouve une erreur à partir d'une correction : version d'origine (inchangée) + état actuel (alias de fusion suivis). */
+/** Retrouve une erreur à partir d'une correction : version d'origine (inchangée) + état actuel (alias de fusion suivis).
+ *  Même logique (makeResolver) que celle utilisée par les écrans de correction et la synthèse. */
 export async function resolveError(examId, version, errorId) {
-  const old = await getGridVersion(examId, version); const original = old?.errors.find(e => e.id === errorId) || null;
-  const { grid: cur } = await loadCurrent(examId); let id = errorId; const seen = new Set();
-  while (cur.aliases[id] && !seen.has(id)) { seen.add(id); id = cur.aliases[id]; }
-  const current = cur.errors.find(e => e.id === id) || null;
-  return { original, current, mergedInto: id !== errorId ? id : null, existsInCurrent: !!current };
+  const old = await getGridVersion(examId, version); const { grid: cur } = await loadCurrent(examId);
+  return makeResolver(new Map([[version, old]]), cur)(version, errorId);
 }
+export async function loadAllVersions(examId) { return new Map((await db.getAll('grids', 'examId', examId)).map(g => [g.version, g])); }
 
 /* ---------- Contrôles : création, modèles (import/export) ---------- */
 export async function createExamWithGrid(classId, title, template = null) {

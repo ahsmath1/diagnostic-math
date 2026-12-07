@@ -1,91 +1,89 @@
-# Rapport de tests — LOT 2
+# Rapport de tests — LOT 3
 
-**52/52 tests exécutés réussis** (31/31 nouveaux tests LOT 2 + 21/21 tests LOT 1 rejoués en non-régression).
+**85/85 tests exécutés réussis** : 33/33 nouveaux tests LOT 3 + 31/31 (LOT 2) + 21/21 (LOT 1) rejoués en non-régression. Aucun test ignoré.
 
-Exécution : vrai Chromium (Playwright) contre l'application servie en HTTP local, fichiers réels `2AC-noms.xlsx` et grille pilote. Scripts : `tests/run_tests_lot2.py`, `tests/run_tests.py`. Résultats bruts : `tests/results_lot2.json`, `tests/results.json`.
+Exécution dans un vrai Chromium (Playwright) contre l'application servie en HTTP local ; classe réelle `2AC-noms.xlsx` (39 élèves, noms arabes) et grille pilote. Commande : `python3 -m http.server 8765` puis `python3 tests/run_tests.py`, `tests/run_tests_lot2.py`, et dans `tests/` : `run_tests_lot3a.py`, `run_tests_lot3b.py`, `run_tests_lot3c.py`. Résultats bruts : `tests/results*.json`. Captures : `tests/captures/`.
 
-## Tests demandés pour le LOT 2
+## Tests demandés par le prompt LOT 3
 
-| Demande | Test | Résultat |
+| Demande | Tests | Résultat |
 |---|---|---|
-| T05 chargement de la grille pilote 2AC | T05, T05b | ✅ ✅ |
-| T06 ajout et modification d'une erreur | T06 | ✅ |
-| T18 contrôle de structure différente | T18, T18c | ✅ ✅ |
-| Contrôle 3AC avec exactement 3 compétences | T18b | ✅ |
-| Modification d'une grille après utilisation | V01, V02 | ✅ ✅ |
-| Conservation des anciennes corrections | V03, V04, V05, V06 | ✅ ✅ ✅ ✅ |
-| Fonctionnement hors ligne | T15b | ✅ |
+| T07 Correction individuelle | T07, A01, A02, A03 | ✅ ✅ ✅ ✅ |
+| T08 Correction collective | T08 | ✅ |
+| T09 Synchronisation des modes | T09, G03 | ✅ ✅ |
+| T10 Synthèse diagnostique | T10a, T10b, T10c, T10d, T10e, T10f | ✅ ✅ ✅ ✅ ✅ ✅ |
+| T13 États des questions | T13, A04 | ✅ ✅ |
+| T19 Historique | T19a, T19b, T19c, T19d, T19e | ✅ ✅ ✅ ✅ ✅ |
+| T20 Sécurité | T20a, T20b, T20c | ✅ ✅ ✅ |
+| T21 Ergonomie 375 px | T21a, T21b, T21c | ✅ ✅ ✅ |
+| T22 Hors ligne et persistance | T22a, G04, G05 | ✅ ✅ ✅ |
 
-## Détail — LOT 2
+Module G (sauvegarde, hors ligne, doublons, modifications rapides) : G03, G04, G05, T22a. Sous CSP stricte réelle : E02c.
 
-| ID | Test | Résultat | Détail |
-|---|---|---|---|
-| T05 | Chargement de la grille pilote 2AC depuis l’application (5 exercices, 13 questions, 7 sous-questions, 13 compétences, 64 erreurs F1–F6, P1–P19, C1–C21, EQ1–EQ11, S1–S7) | ✅ | Version 1 · 5 exercice(s) · 13 question(s) · 7 sous-question(s) · 13 compétence(s) · 64 erreur(s) · 20 pt |
-| T05b | Expression masquée (Ex.2 B, 1re expression) NON inventée : signalée « à vérifier », éditable | ✅ | [Expression partiellement masquée dans le scan — à saisir manuellement] |
-| S10 | Grille non figée dans le code source (aucun code d’erreur ni énoncé du pilote dans js/*.js ; données dans data/*.json) | ✅ |  |
-| S11 | Modules de correction/grille sans accès aux noms : aucun import de roster.js / identities.js ; aucune fonction exportée renvoyant un nom | ✅ | imports interdits={} |
-| T06 | Ajout puis modification d’une erreur depuis l’interface (identifiant stable conservé) | ✅ | lignes 64→65 |
-| Q01 | Qualification : individuelle, groupée (3 erreurs d’un coup), défaut « À confirmer », 3 valeurs distinctes | ✅ | {"F1": "difficulte_maitrise", "F2": "difficulte_maitrise", "F3": "difficulte_maitrise", "F4": "a_confirmer", "P1": "ponctuelle", "P2": "a_confirmer"} |
-| Q02 | Suggestion automatique (IA) sans effet tant que l’enseignant ne la valide pas | ✅ | avant=a_confirmer, après validation=ponctuelle |
-| Q03 | Filtres de la banque (exercice, qualification) | ✅ | 20 erreur(s) affichée(s) sur 65 / 4 erreur(s) affichée(s) sur 65 |
-| I01 | Import CSV de la banque d’erreurs : lignes valides ajoutées, lignes invalides rejetées avec motif | ✅ | 2 erreur(s) importée(s), 2 rejetée(s) : ligne 4 (question « 9.9 » introuvable) ; ligne 5 (compétence « Inexistante » inconnue) |
-| M01 | Export → import d’un modèle : structure identique ; modèle incohérent refusé ; duplication = structure seule | ✅ | copie: 67 erreurs; refus: Modèle incohérent : question « inexistante » inconnu(e). |
-| T18 | Contrôle de structure différente (2 exercices, 3 questions, 1 sous-question, créé depuis l’interface) sans toucher au code | ✅ | Version 1 · 2 exercice(s) · 3 question(s) · 1 sous-question(s) · 3 compétence(s) · 3 erreur(s) · 20 pt |
-| T18b | Contrôle 3AC avec EXACTEMENT 3 compétences, chacune reliée à ses questions et erreurs | ✅ | Version 1 · 2 exercice(s) · 3 question(s) · 1 sous-question(s) · 3 compétence(s) · 3 erreur(s) · 20 pt |
-| T18c | Cas limites : contrôle à 1 question puis 30 compétences (nombre libre) | ✅ |  |
-| V01 | Première correction : version 1 figée ; réponses refusées si erreur inconnue, question non traitée avec erreur, ou élève absent | ✅ | ["Erreur inconnue dans la grille courante.", "Une question non traitée / non évaluée ne peut pas porter d’erreur.", "Élève absent : aucune erreur ne peut lui être attribuée."] |
-| V02 | Modification après usage (interface + 5 opérations structurelles) : UNE seule nouvelle version (v2), v1 intacte octet pour octet | ✅ | versions=[[2, True, False], [1, False, True]] |
-| V03 | Toutes les corrections historiques conservées à l’identique après modification de la grille | ✅ | 4 réponses |
-| V04 | Chaque erreur d’une ancienne correction reste retrouvable : libellé d’origine intact ; renommée / déplacée / fusionnée / supprimée résolues correctement | ✅ | {"P1": {"orig": "P1 — à renseigner", "cur": "P1 — base négative : signe oublié", "merged": false, "exists": true, "q": "753498f9-367d-4580-928d-df9cb09f442f"}, "P2": {"orig": "P2 — à renseigner", "cur": "P2 — à renseigner", "merged": false, "exists": true, "q" |
-| V05 | Nouvelle correction après v2 → rattachée à v2 et la fige ; modification suivante → v3 ; erreur supprimée refusée dans la grille courante | ✅ | [[3, True, False], [2, False, True], [1, False, True]] / Erreur inconnue dans la grille courante. |
-| V06 | Contrôle d’intégrité global (grilles, références, versions des corrections) sans anomalie | ✅ | [] |
-| V07 | Écran Versions : historique (3 versions), journal des modifications et différences | ✅ | 3 versions |
-| P01 | Fermer / rouvrir : grilles, versions et corrections conservées à l’identique | ✅ | grilles=7 |
-| B01 | Export/restauration : grilles versionnées et corrections restaurées à l’identique (schéma v2) | ✅ | {"classes": 2, "students": 39, "identities": 39, "exams": 5, "attendance": 6, "grids": 7} |
-| B02 | Sauvegarde altérée ou incohérente (référence cassée dans une grille) refusée | ✅ |  |
-| N01 | Noms : visibles seulement sur demande dans les présences ; masqués dès qu’on quitte l’écran (grille, classes, correction) ; aucun bouton dans la correction | ✅ | affiché sur demande=True, sur grille=0, après retour=0, après classes=0, en correction=0, bouton en correction=0, libellé=Afficher les noms (présences) |
-| C01 | Primitives de chiffrement préparées (AES-GCM + PBKDF2) : aller-retour exact ; mauvais code, mauvais élève, donnée altérée refusés | ✅ | {"ok": "ايت بجغي  فاطمة الزهراء", "plainInCt": false, "wrongKey": "refusé", "wrongAad": "refusé", "tamper": "refusé"} |
-| T15b | Hors ligne : rechargement de la grille, ajout d’une erreur, chargement de la grille pilote (64 erreurs) | ✅ | SW actif=True |
-| T16b | Grille sur téléphone 375 px : 4 onglets sans défilement horizontal de la page, cibles principales ≥ 44 px, formulaire contenu dans l’écran | ✅ | débordements={'structure': 0, 'competences': 0, 'erreurs': 0, 'versions': 0}, petites cibles={'structure': 0, 'competences': 0, 'erreurs': 0, 'versions': 0} |
-| E02b | Grille et formulaires fonctionnent sous la CSP stricte (aucun script inline ni eval) | ✅ |  |
-| E01 | Aucune erreur JavaScript inattendue pendant les tests | ✅ |  |
-| G01 | Migration d’une base LOT 1 (v1) vers LOT 2 (v2) : données intactes, nouveau magasin créé, contrôle ancien doté d’une grille vide | ✅ | 1→2 {'classes': 1, 'students': 39, 'ident': 39, 'exams': 1, 'att': 1, 'abs': 1} |
-| G02 | Une sauvegarde du LOT 1 (schéma v1) se restaure dans le LOT 2 ; la grille manquante est recréée à l’ouverture | ✅ | {"classes": 1, "students": 39, "grids": 0, "integ": []} |
-
-## Détail — non-régression LOT 1
+## Détail — LOT 3 (A : individuel/tableau/états)
 
 | ID | Test | Résultat | Détail |
 |---|---|---|---|
-| T01 | Importer les 39 élèves du fichier fourni | ✅ | aperçu=39, en base=39 |
-| T02 | Noms arabes identiques au fichier Excel (comparaison exacte) | ✅ | 39/39 identiques=True; espaces doubles conservés=True; affichage DOM n°4 ok=True |
-| S01 | Doublon de numéro refusé | ✅ | Le numéro 7 est déjà utilisé dans cette classe. |
-| S02 | Doublon de nom (variantes arabes/espaces) refusé | ✅ |  |
-| S03 | Injection HTML/JS neutralisée (texte affiché littéralement) | ✅ | script exécuté=None, balises injectées=0 |
-| S04 | Retrait d’un élève = suppression douce (donnée conservée, restaurable) | ✅ | [True] |
-| S05 | Réimport du même fichier : doublons détectés, rien d’ajouté | ✅ |  |
-| S06 | Import CSV (BOM, « ; », guillemets, arabe, accents) | ✅ | [[1, 'Élève, Premier'], [2, 'سلمى الهروي'], [3, 'Jean-Luc Dupont']] |
-| T03 | Marquer plusieurs élèves absents | ✅ | 36 présent(s) · 3 absent(s) · non évalués : 36 · en cours : 0 · terminés : 0 |
-| T04 | Les absents sont exclus de la liste de correction | ✅ | 36 élèves listés |
-| T17 | Aucun nom visible en correction ni dans les présences (par défaut) ; l’API ne renvoie pas de nom | ✅ | fuites correction=0, présences=0, champs API=['answers', 'correctionStatus', 'examId', 'id', 'number', 'presence', 'studentId', 'updatedAt'] |
-| T13a | États présent/absent/non évalué/en cours/terminé distincts, sans perte au changement de statut | ✅ | {"midPresence": "absent", "midStatus": "termine", "inList": false, "backStatus": "termine", "sum": {"total": 39, "present": 36, "absent": 3, "non_evalue": 34, "en_cours": 1, "termine": 1}, "bad": "Statut de correction inconnu."} |
-| T11 | Fermer et rouvrir : l’application reprend où elle en était | ✅ | absents=[5, 12, 30] |
-| T12 | Conservation exacte de toutes les données après réouverture | ✅ | classes=2, élèves=43, présences=5 |
-| T14a | Export complet : format, version, comptages, empreinte SHA-256 | ✅ | {"classes": 2, "students": 43, "identities": 43, "exams": 1, "attendance": 5, "grids": 1} |
-| T14b | Sauvegarde altérée refusée (contrôle d’empreinte) | ✅ |  |
-| T14c | Restauration : état identique à l’export, confirmation par saisie, instantané de sécurité créé | ✅ | classes avant restauration=0 |
-| T15 | Fonctionnement hors ligne (rechargement, modification, export, import Excel) | ✅ | service worker actif=True, export hors ligne ok=True, import xlsx hors ligne ok=True |
-| T16 | Interface téléphone 375 px : pas de défilement horizontal, cibles tactiles ≥ 44 px, saisie tactile | ✅ | débordements=(0, 0, 0), cibles trop petites=0 |
-| E02 | L’application fonctionne sous la Content-Security-Policy stricte (aucun script inline, aucun eval) | ✅ |  |
-| E01 | Aucune erreur JavaScript pendant l’ensemble des tests | ✅ | Error: Le numéro 7 est déjà utilisé dans cette classe.     at assertNoDuplicate (http://localhost:8765/js/roster.js:43:36)     at async Module.addStudent (http://localhost:8765/js/roster.js:51:3)     at async HTMLFormElement.onsubmit (http://localhost:8765/js/ |
+| T07 | Correction individuelle : 7 réponses enregistrées (traitée + erreurs, non traitée, non évaluée en lot, 6 cases cochées sans pause) ; fermeture/réouverture à l’identique | ✅ | 7/7 réponses conformes; états={'1.1': 'traitee', '2.1 a)': 'non_traitee', '2.2 a)': 'non_evaluee', '3.1': 'none'} |
+| A01 | En-tête individuel : numéro, présence, état, progression ; recherche d’erreur (liste > 8) ; indicateur « Enregistré » ; Terminer refusé tant que des cases sont vides | ✅ | ('1', 'Présent', 'Non évalué', '0/18 case(s) renseignée(s) · 0 erreur(s) attribuée(s)') / 7/18 case(s) renseignée(s) · 11 erreur(s) attribuée(s) / Correction en cours / Enregistré ✓ |
+| A02 | Terminer la correction : refusée si incomplète (API) ; possible seulement quand toutes les cases ont un statut ; état recalculé (effacer une case → en cours ; re-remplir → reste en cours jusqu’à « Terminer ») | ✅ | Correction incomplète : 18 case(s) sans statut. / termine/en_cours/en_cours |
+| A03 | Navigation : suivant saute l’absent (4 → 6), précédent, accès direct à un numéro, absent refusé (saisie et URL), précédent désactivé au premier élève | ✅ | n° 6 → / Le n° 5 n’est pas dans la liste de correction (absent ou ine |
+| T13 | États de réponse : traitée / non traitée / non évaluée ; changement (avec confirmation si des erreurs sont retirées, annulation respectée) ; refus d’erreur sur question non traitée/non évaluée, d’une autre question, d’une autre sous-question | ✅ | [['traitee', 1]] [['non_traitee', 0]] {'nt+err': 'Une question non traitée / non évaluée ne peut pas porter d’erreur.', 'ne+err': 'Une question non traitée / non évaluée ne peut pas porter d’erreur.', 'autre question': "Cette erreur n'appar |
+| A04 | Absent : aucune réponse acceptée ; échec d’enregistrement signalé (« Erreur d’enregistrement ») et écran resynchronisé | ✅ | Élève absent : aucune erreur ne peut lui être attribuée. / Erreur d'enregistrement |
+| T08 | Correction collective : tableau 18 colonnes × 38 présents (absent exclu), 3 cellules corrigées dont « Valider et élève suivant », états NT / NE / codes affichés, données enregistrées | ✅ | {8: 'F3', 9: 'NT', 10: 'F4', 11: 'NE'} {'8': [['traitee', ['F3']]], '9': [['non_traitee', []]], '10': [['traitee', ['F4']]], '11': [['non_evaluee', []]]} |
+| T09 | Synchronisation : individuel → tableau (P13 visible), tableau → individuel (P16 visible, progression à jour), individuel → tableau (NE) | ✅ | P13 {'2.3': ('traitee', ['P13']), '2.4': ('traitee', ['P16'])} NE 2/18 case(s) renseignée(s) · 2 erreur(s) attribuée(s) |
+| G03 | Écritures concurrentes : 18 enregistrements simultanés sur un même élève, aucun perdu, aucun doublon d’enregistrement | ✅ | 18 réponses, 1 enregistrement |
+| E01 | Aucune erreur JavaScript inattendue | ✅ |  |
 
-## Non exécutés (hors périmètre du LOT 2)
+## Détail — LOT 3 (B : synthèse et historique)
 
-- T07–T10 (correction individuelle, tableau global, synchronisation) et le volet « question non traitée / non évaluée » de T13 : LOT 3. Le LOT 2 fournit seulement la couche de données (`setAnswer`, versions) testée par V01–V06 ; aucune interface de saisie de correction n'existe encore.
+| ID | Test | Résultat | Détail |
+|---|---|---|---|
+| T10a | Synthèse générale : effectifs 12 / 10 présents / 2 absents ; 2 non commencées, 7 en cours, 1 terminée | ✅ | {"total": 12, "presents": 10, "absents": 2, "non_evalue": 2, "en_cours": 7, "termine": 1} |
+| T10b | Analyse par question : 5 cases comparées à une seconde implémentation indépendante + contrôles manuels (ex. 1.1 : 6 traitées, 83,3 % avec erreur) | ✅ | {"1.1": [6, 5, 83.3], "2.1 a)": [4, 3, 75], "2.1 b)": [4, 3, 75], "2.3": [4, 2, 50], "2.4": [3, 2, 66.7]} |
+| T10c | Analyse par erreur : élèves concernés, dénominateur, % ; classement (F1, P1, F2, P2, P13) ; occurrences par qualification (6 difficultés / 4 ponctuelles / 9 à confirmer) ; absents exclus (F1 = 4 élèves, non 6) | ✅ | {"F1": [4, 6, 66.7], "P1": [3, 5, 60], "F2": [2, 6, 33.3], "P2": [2, 5, 40], "P13": [2, 4, 50], "P16": [2, 3, 66.7], "P3": [1, 5, 20], "P14": [1, 4, 25], "P17": [1, 3, 33.3]} |
+| T10d | Analyse par compétence : indicateurs conformes à la seconde implémentation et aux calculs manuels ; taux de maîtrise NON calculé (null) ; aucun taux inventé pour les compétences sans donnée | ✅ | {"Fractions": [6, 5, 83.3], "Puissances": [5, 4, 80], "Racine carr\u00e9e": [4, 2, 50], "\u00c9quation": [3, 2, 66.7]} |
+| T10e | Écran de synthèse : effectifs, classement, ligne d’erreur (4/6, 66,7 %), compétence (83,3 %, « non calculé »), filtre par qualification, définitions des indicateurs affichées | ✅ | {'total': '12', 'presents': '10', 'absents': '2', 'non_evalue': '2', 'en_cours': '7', 'termine': '1'} / F1 — F1 — à renseigner : 4 élève(s) (66,7 % des réponses traitées) |
+| T10f | Suivi : 10 élèves présents (absents exclus), compteurs par élève (élève 1 : 4 traitées, 1 non traitée, 0 non évaluée, 13 sans réponse, 5 erreurs), états cohérents, bouton « Reprendre » mène au 1er élève inachevé | ✅ | [1, 'en_cours', [4, 1, 0, 13, 5]] Reprendre : élève n° 1 / 10 présent(s) · 2 absent(s) · non évalués : 2 · en cours : 7 · terminés : 1 · 18 case(s) de réponse par élève |
+| T19a | Grille modifiée après correction (renommage, fusion, suppression d’erreur, déplacement, suppression d’une question) : v2 créée, v1 identique, TOUTES les réponses identiques | ✅ | [[2, True, False], [1, False, True]] |
+| T19b | resolveError() (fonction du LOT 2) et le résolveur des écrans donnent exactement les mêmes résultats pour toutes les erreurs enregistrées | ✅ | {"same": 9, "diff": [], "n": 9} |
+| T19c | Réouverture des corrections de la version 1 : libellés ORIGINAUX exacts + état actuel (P14 fusionnée dans P13 ; F1 renommée avec le nouveau libellé ; P3 déplacée) ; réponses sur la question supprimée listées avec P16/P17 d’origine ; bandeau « version 1 » | ✅ | 'Traitée\nTraitée\nNon traitée\nNon évaluée\nEffacer\n\nCorrigée avec la version 1 de la grille (version actuelle : 2). Les libellés sont ceux de la version 1.\n\nP13\nP13 — à renseigner\ndifficulté\nP14\nP14 — à renseigner\nà confirmer\nP1 |
+| T19d | Aucun recalcul rétroactif : modifier une réponse de v1 la garde en v1 avec les libellés d’origine ; une nouvelle réponse utilise v2 et le nouveau libellé | ✅ | F1 — F1 — à renseigner / F1 — F1 — signe oublié (renommée) / [1, 3] 2 |
+| T19e | Tableau et synthèse après v2 : codes d’origine dans les cellules anciennes (P13 P14), 17 colonnes ; synthèse : P17 « retirée », P13 « fusion : P14 » (2 élèves, 3 occurrences), compteurs d’élèves inchangés | ✅ | P13 P14 17 39 / 2/3 |
+| E01 | Aucune erreur JavaScript inattendue | ✅ |  |
 
-## Réserves et défauts trouvés pendant les tests
+## Détail — LOT 3 (C : sécurité, ergonomie, hors ligne)
 
-- **Défaut corrigé (anonymat)** : en navigation très rapide, l'écran des présences pouvait encore afficher les noms une fraction de seconde après avoir été quitté, et une navigation enchaînée pouvait même ne pas les masquer. Corrigé : masquage selon l'ancienne/nouvelle adresse de l'événement, effacement immédiat de l'écran, masquage aussi quand l'onglet passe en arrière-plan. Vérifié : 0 fuite sur 25 essais rapides et test N01. Ce défaut est apparu de façon intermittente avant correction.
-- **Service worker** : passé en « réseau d'abord, cache en secours » pour que les mises à jour arrivent immédiatement en ligne. Pour un utilisateur venant du LOT 1 (ancien service worker « cache d'abord »), la mise à jour demande un ou deux rechargements (test G01 : attente du remplacement de l'ancien cache).
-- Hors ligne et téléphone : Chromium uniquement ; téléphone émulé (375×667, tactile), pas un vrai appareil ; Safari/iOS non testé.
-- Le harnais désactive la CSP pour ses attentes internes ; E02/E02b vérifient séparément le fonctionnement sous la CSP stricte réelle.
-- G01/G02 : migration testée avec un vrai code LOT 1 (base v1 créée par l'ancienne application) puis remplacement des fichiers.
+| ID | Test | Résultat | Détail |
+|---|---|---|---|
+| T20a | Aucun nom (ni caractère arabe) dans le HTML, le texte, les attributs des 5 écrans de correction (suivi, individuel, tableau, fenêtre de cellule, synthèse) ; aucun bouton « afficher les noms » | ✅ | [('suivi', True), ('tableau', True), ('synthèse', True), ('individuel', True), ('fenêtre de cellule', True)] |
+| T20b | Données exportées : matrice CSV (numéros uniquement), données des écrans (correctionData), sauvegarde : les noms n’existent que dans le magasin « identities » ; corrections, grilles, contrôles sans nom | ✅ | CSV ok=True, correctionData ok=True, sauvegarde ok=True (39 identités isolées) |
+| T20c | Restrictions d’accès aux identités : aucun module de correction n’atteint roster.js / identities.js (graphe d’imports complet, y compris indirect) ; aucune fonction exportée ne manipule un nom ; identities.js, roster.js et crypto-vault.js strictement inchangés depuis le LOT 2 ; chiffrement non activé | ✅ | chemins interdits={}, fichiers inchangés=True |
+| T22a | Hors ligne (service worker actif) : correction individuelle + tableau + synthèse ; fermeture de l’onglet puis réouverture hors ligne : données identiques, cases restaurées | ✅ | SW=True traitee 1 non_traitee C9 |
+| G04 | Modifications rapides : 35 clics enchaînés sans pause, état en base = état affiché ; aucun doublon d’enregistrement (identifiants et élèves uniques) | ✅ | 7 cochées ; enregistrements [9, 9, 9] |
+| G05 | Sauvegarde : les corrections et toutes les versions de grille sont dans l’export ; après suppression puis restauration : base identique, intégrité sans anomalie, corrections relues à l’écran | ✅ | 98 réponses exportées ; intégrité=[] |
+| E01 | Aucune erreur JavaScript inattendue | ✅ |  |
+| T21a | Écran 375 px, tactile : correction individuelle (touches sur état et erreurs enregistrées, cibles ≥ 44 px, cases à cocher ≥ 24 px) sans débordement horizontal | ✅ | cochées par tap=['F2', 'F5'], cibles trop petites=0, case=24px, débordement=0 |
+| T21b | Tableau sur 375 px : défilement horizontal ET vertical dans le tableau seul, première colonne (numéro) et en-têtes fixes pendant le défilement, cellules ≥ 44 × 48 px, page sans débordement | ✅ | {"h1": 38, "leak": 0, "canX": true, "canY": true, "sx": 420, "sy": 260, "colDelta": 1, "headDelta": 1, "numVisible": true, "minH": 48, "minW": 56} |
+| T21c | Fenêtre de cellule sur 375 px : contenue dans l’écran, boutons ≥ 44 px, correction par tap enregistrée (C13) ; suivi et synthèse sans débordement | ✅ | fit=True, petits=0, cellule=C13, débordements=(0, 0) |
+| E02c | Les 4 écrans de correction fonctionnent sous la CSP stricte réelle (aucun script inline, aucun eval) | ✅ |  |
+
+## Non-régression LOT 1 et LOT 2
+
+52/52 réussis (détail dans `RAPPORT_TESTS_LOT2.md`, `tests/results.json`, `tests/results_lot2.json`).
+
+Deux adaptations de sélecteurs, sans changer ce qui est vérifié : l'ancienne « liste de correction » du LOT 1 (une grille de pastilles, `#correction-grid`) est remplacée par le vrai suivi de correction (`#progress-table`) ; T04, T16 (LOT 1) et N01 (LOT 2) lisent désormais ce tableau. Les contrôles restent les mêmes : seuls les présents sont listés, par numéro, sans nom, sans débordement sur 375 px.
+
+## Défauts trouvés et corrigés pendant les tests
+
+- **Mise à jour perdue possible (audit LOT 2)** : `setAnswer` lisait puis écrivait en deux transactions ; deux saisies rapides sur un même élève pouvaient s'écraser. Corrigé par une lecture-modification-écriture atomique (`db.rmw`). Prouvé par G03 (18 écritures simultanées, 0 perdue) et G04 (35 clics enchaînés).
+- **État de correction non relié aux réponses (audit LOT 2)** : désormais recalculé à chaque écriture dans la même transaction.
+- **Défaut visuel trouvé sur capture** : l'en-tête fixe du tableau laissait entrevoir des cases quand un titre d'exercice passait à la ligne. Hauteurs d'en-tête fixées ; T21b mesure désormais ce cas (échantillonnage de points) et la hauteur d'en-tête.
+- **Test corrigé par moi (pas l'application)** : mes comptages manuels de la synthèse contenaient deux erreurs (5 erreurs et non 7 pour l'élève 1 ; F1 concerne 4 élèves et non 5) ; un bloc replié masquait un texte lu par le test. L'application et la seconde implémentation de référence concordaient ; les attentes ont été recomptées à la main.
+- Les premières exécutions ont aussi révélé des erreurs d'attente de test (écran périmé encore affiché pendant une navigation) : corrigées dans les tests ; l'application nettoie désormais ses saisies en attente avant chaque navigation (`flushWrites`).
+
+## Réserves
+
+- Chromium uniquement ; téléphone **émulé** (375×667, tactile) ; Safari/iOS non testé ; aucun test sur très grande classe (testé : 39 élèves × 18 cases).
+- La synthèse est vérifiée contre une **seconde implémentation indépendante** écrite dans le test (Python) et contre des calculs manuels ; elle ne remplace pas une relecture pédagogique des définitions (écran « Définitions des indicateurs »).
+- Les intitulés des 64 erreurs de la grille pilote restent « à renseigner » (non fournis) : les écrans les affichent tels quels.

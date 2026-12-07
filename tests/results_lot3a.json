@@ -1,0 +1,62 @@
+[
+ {
+  "id": "T07",
+  "label": "Correction individuelle : 7 réponses enregistrées (traitée + erreurs, non traitée, non évaluée en lot, 6 cases cochées sans pause) ; fermeture/réouverture à l’identique",
+  "ok": true,
+  "detail": "7/7 réponses conformes; états={'1.1': 'traitee', '2.1 a)': 'non_traitee', '2.2 a)': 'non_evaluee', '3.1': 'none'}"
+ },
+ {
+  "id": "A01",
+  "label": "En-tête individuel : numéro, présence, état, progression ; recherche d’erreur (liste > 8) ; indicateur « Enregistré » ; Terminer refusé tant que des cases sont vides",
+  "ok": true,
+  "detail": "('1', 'Présent', 'Non évalué', '0/18 case(s) renseignée(s) · 0 erreur(s) attribuée(s)') | 7/18 case(s) renseignée(s) · 11 erreur(s) attribuée(s) | Correction en cours | Enregistré ✓"
+ },
+ {
+  "id": "A02",
+  "label": "Terminer la correction : refusée si incomplète (API) ; possible seulement quand toutes les cases ont un statut ; état recalculé (effacer une case → en cours ; re-remplir → reste en cours jusqu’à « Terminer »)",
+  "ok": true,
+  "detail": "Correction incomplète : 18 case(s) sans statut. | termine/en_cours/en_cours"
+ },
+ {
+  "id": "A03",
+  "label": "Navigation : suivant saute l’absent (4 → 6), précédent, accès direct à un numéro, absent refusé (saisie et URL), précédent désactivé au premier élève",
+  "ok": true,
+  "detail": "n° 6 → | Le n° 5 n’est pas dans la liste de correction (absent ou ine"
+ },
+ {
+  "id": "T13",
+  "label": "États de réponse : traitée / non traitée / non évaluée ; changement (avec confirmation si des erreurs sont retirées, annulation respectée) ; refus d’erreur sur question non traitée/non évaluée, d’une autre question, d’une autre sous-question",
+  "ok": true,
+  "detail": "[['traitee', 1]] [['non_traitee', 0]] {'nt+err': 'Une question non traitée / non évaluée ne peut pas porter d’erreur.', 'ne+err': 'Une question non traitée / non évaluée ne peut pas porter d’erreur.', 'autre question': \"Cette erreur n'appartient pas à cette question.\", 'autre sous-question': 'Cette erreur vise une autre sous-question.', 'ok sous-question': 'accepté'} ['traitee', 'non_traitee', 'non_evaluee', 'traitee']"
+ },
+ {
+  "id": "A04",
+  "label": "Absent : aucune réponse acceptée ; échec d’enregistrement signalé (« Erreur d’enregistrement ») et écran resynchronisé",
+  "ok": true,
+  "detail": "Élève absent : aucune erreur ne peut lui être attribuée. | Erreur d'enregistrement"
+ },
+ {
+  "id": "T08",
+  "label": "Correction collective : tableau 18 colonnes × 38 présents (absent exclu), 3 cellules corrigées dont « Valider et élève suivant », états NT / NE / codes affichés, données enregistrées",
+  "ok": true,
+  "detail": "{8: 'F3', 9: 'NT', 10: 'F4', 11: 'NE'} {'8': [['traitee', ['F3']]], '9': [['non_traitee', []]], '10': [['traitee', ['F4']]], '11': [['non_evaluee', []]]}"
+ },
+ {
+  "id": "T09",
+  "label": "Synchronisation : individuel → tableau (P13 visible), tableau → individuel (P16 visible, progression à jour), individuel → tableau (NE)",
+  "ok": true,
+  "detail": "P13 {'2.3': ('traitee', ['P13']), '2.4': ('traitee', ['P16'])} NE 2/18 case(s) renseignée(s) · 2 erreur(s) attribuée(s)"
+ },
+ {
+  "id": "G03",
+  "label": "Écritures concurrentes : 18 enregistrements simultanés sur un même élève, aucun perdu, aucun doublon d’enregistrement",
+  "ok": true,
+  "detail": "18 réponses, 1 enregistrement"
+ },
+ {
+  "id": "E01",
+  "label": "Aucune erreur JavaScript inattendue",
+  "ok": true,
+  "detail": ""
+ }
+]

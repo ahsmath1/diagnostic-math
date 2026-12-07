@@ -64,3 +64,35 @@ label.inline{flex-direction:row;align-items:center;gap:.5rem}.multi{display:flex
 .log{font-size:.9rem;color:var(--muted)}
 #errors-table select.qsel{border-width:2px}
 #errors-table input[type=checkbox]{width:22px;height:22px}
+/* LOT 3 : correction */
+.stu-head h3{margin:0}.stu-nav .num{flex:0 0 80px}
+.state-badge{display:inline-block;padding:.1rem .6rem;border-radius:999px;border:2px solid var(--line);font-size:.85rem;font-weight:600}
+.s-traitee,.cs-termine{border-color:var(--ok)}.s-non_traitee{border-color:#c98a00}.s-non_evaluee{border-color:var(--muted)}.cs-en_cours{border-color:#c98a00}
+.s-none{border-style:dashed}
+.editor{margin:.4rem 0}.seg{display:flex;flex-wrap:wrap;gap:.3rem}
+.seg-btn{min-height:44px;padding:.3rem .8rem}.seg-btn.on{background:var(--brand);color:var(--brand-fg);border-color:var(--brand)}
+.slotcard{border-top:1px solid var(--line);padding:.5rem 0}.srow-h{margin-top:.2rem}
+.errlist{display:flex;flex-direction:column;gap:.15rem;margin:.4rem 0}
+.errrow label{display:flex;gap:.6rem;align-items:center;min-height:44px;padding:.2rem .4rem;border-radius:8px;cursor:pointer}
+.errrow label:hover{background:var(--bg)}.errrow input[type=checkbox]{width:24px;height:24px;flex:0 0 auto}
+.ecode{font-weight:700;min-width:3rem}.edetail{margin-inline-start:2.4rem;font-size:.9rem}
+.esearch{width:100%;font:inherit;padding:.6rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);min-height:44px}
+.chips{list-style:none;margin:.2rem 0;padding:0;display:flex;flex-direction:column;gap:.2rem;font-size:.9rem}.chip-e .flag{color:var(--muted)}
+.tablewrap.tall{max-height:68vh;overflow:auto;border:1px solid var(--line);border-radius:8px}
+.mtx{border-collapse:separate;border-spacing:0;width:max-content;min-width:100%}
+.mtx th,.mtx td{border-bottom:1px solid var(--line);border-inline-end:1px solid var(--line);padding:0;text-align:center;background:var(--card)}
+.mtx thead th{position:sticky;z-index:3;height:38px;padding:.2rem .5rem;font-size:.85rem}
+.mtx thead tr:nth-child(1) th{top:0}.mtx thead tr:nth-child(2) th{top:38px}
+.mtx .sticky-col{position:sticky;left:0;z-index:4;min-width:4.6rem;text-align:start;padding:.2rem .5rem;background:var(--card)}
+.mtx thead .corner{z-index:6}.mtx .mini{font-size:.7rem;color:var(--muted)}
+.cell{font:inherit;color:inherit;min-width:56px;min-height:48px;width:100%;padding:.2rem .4rem;background:transparent;border:0;cursor:pointer;font-size:.85rem}
+.cell:focus-visible{outline:3px solid var(--brand);outline-offset:-3px}
+.cell.s-traitee{background:rgba(46,125,79,.12)}.cell.s-non_traitee{background:rgba(201,138,0,.15)}.cell.s-non_evaluee{background:var(--abs)}.cell.oldv{box-shadow:inset 0 0 0 2px var(--muted)}
+.kv{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.4rem}.kv li{display:flex;justify-content:space-between;gap:.5rem;border:1px solid var(--line);border-radius:8px;padding:.4rem .7rem}
+td.n{text-align:end;font-variant-numeric:tabular-nums}
+#cell-dialog{max-height:94vh;overflow:auto}
+@media (max-width:520px){.seg-btn{flex:1 1 30%}.mtx .sticky-col{min-width:3.6rem}}
+/* hauteur d'en-tête fixe : aucune case ne doit apparaître sous les en-têtes collants */
+.mtx thead th{box-sizing:border-box;height:38px;max-height:38px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mtx thead .corner{height:76px;max-height:76px;vertical-align:middle}
+.mtx thead tr:nth-child(2) th{box-shadow:0 1px 0 var(--line)}

@@ -45,3 +45,11 @@ export function formDialog({ title, intro = null, fields, submitLabel = 'Enregis
   });
 }
 export const promptDialog = async ({ title, label, value = '', confirmLabel }) => (await formDialog({ title, submitLabel: confirmLabel, fields: [{ name: 'v', label, value, required: true }] }))?.v ?? null;
+
+/** Indicateur d'enregistrement discret : Enregistrement… / Enregistré ✓ / Erreur d'enregistrement. */
+export async function trackSave(promise) {
+  const el = document.getElementById('save-state');
+  if (el) { el.textContent = 'Enregistrement…'; el.dataset.state = 'saving'; }
+  try { const r = await promise; if (el) { el.textContent = 'Enregistré ✓'; el.dataset.state = 'saved'; } return r; }
+  catch (e) { if (el) { el.textContent = "Erreur d'enregistrement"; el.dataset.state = 'error'; } fail(e); throw e; }
+}

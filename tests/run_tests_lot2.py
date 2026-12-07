@@ -213,7 +213,7 @@ with sync_playwright() as p:
     page.click('#btn-grid'); page.wait_for_selector('#grid-view'); on_grid = first(page.inner_text('body'))
     page.goto(BASE + f'#/controle/{eid}'); page.wait_for_selector('#presence-grid .chip'); time.sleep(0.4); after_leave = first(page.inner_text('body')); lbl = page.inner_text('#btn-reveal')
     page.click('#btn-reveal'); page.wait_for_selector('#presence-grid .name'); page.goto(BASE + '#/classes'); page.goto(BASE + f'#/controle/{eid}'); page.wait_for_selector('#presence-grid .chip'); time.sleep(0.4); after_classes = first(page.inner_text('body'))
-    page.click('#btn-correction'); page.wait_for_selector('#correction-grid'); in_corr = first(page.inner_text('body')); has_btn = page.locator('#btn-reveal').count()
+    page.click('#btn-correction'); page.wait_for_selector('#progress-table'); in_corr = first(page.inner_text('body')); has_btn = page.locator('#btn-reveal').count()
     record('N01', 'Noms : visibles seulement sur demande dans les présences ; masqués dès qu’on quitte l’écran (grille, classes, correction) ; aucun bouton dans la correction', shown and not on_grid and not after_leave and not after_classes and not in_corr and has_btn == 0 and 'Afficher' in lbl, f'affiché sur demande={shown}, sur grille={len(on_grid)}, après retour={len(after_leave)}, après classes={len(after_classes)}, en correction={len(in_corr)}, bouton en correction={has_btn}, libellé={lbl}')
 
     # ---------- Chiffrement : primitives préparées ----------

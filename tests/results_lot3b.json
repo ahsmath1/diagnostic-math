@@ -1,0 +1,74 @@
+[
+ {
+  "id": "T10a",
+  "label": "Synthèse générale : effectifs 12 / 10 présents / 2 absents ; 2 non commencées, 7 en cours, 1 terminée",
+  "ok": true,
+  "detail": "{\"total\": 12, \"presents\": 10, \"absents\": 2, \"non_evalue\": 2, \"en_cours\": 7, \"termine\": 1}"
+ },
+ {
+  "id": "T10b",
+  "label": "Analyse par question : 5 cases comparées à une seconde implémentation indépendante + contrôles manuels (ex. 1.1 : 6 traitées, 83,3 % avec erreur)",
+  "ok": true,
+  "detail": "{\"1.1\": [6, 5, 83.3], \"2.1 a)\": [4, 3, 75], \"2.1 b)\": [4, 3, 75], \"2.3\": [4, 2, 50], \"2.4\": [3, 2, 66.7]}"
+ },
+ {
+  "id": "T10c",
+  "label": "Analyse par erreur : élèves concernés, dénominateur, % ; classement (F1, P1, F2, P2, P13) ; occurrences par qualification (6 difficultés / 4 ponctuelles / 9 à confirmer) ; absents exclus (F1 = 4 élèves, non 6)",
+  "ok": true,
+  "detail": "{\"F1\": [4, 6, 66.7], \"P1\": [3, 5, 60], \"F2\": [2, 6, 33.3], \"P2\": [2, 5, 40], \"P13\": [2, 4, 50], \"P16\": [2, 3, 66.7], \"P3\": [1, 5, 20], \"P14\": [1, 4, 25], \"P17\": [1, 3, 33.3]}"
+ },
+ {
+  "id": "T10d",
+  "label": "Analyse par compétence : indicateurs conformes à la seconde implémentation et aux calculs manuels ; taux de maîtrise NON calculé (null) ; aucun taux inventé pour les compétences sans donnée",
+  "ok": true,
+  "detail": "{\"Fractions\": [6, 5, 83.3], \"Puissances\": [5, 4, 80], \"Racine carr\\u00e9e\": [4, 2, 50], \"\\u00c9quation\": [3, 2, 66.7]}"
+ },
+ {
+  "id": "T10e",
+  "label": "Écran de synthèse : effectifs, classement, ligne d’erreur (4/6, 66,7 %), compétence (83,3 %, « non calculé »), filtre par qualification, définitions des indicateurs affichées",
+  "ok": true,
+  "detail": "{'total': '12', 'presents': '10', 'absents': '2', 'non_evalue': '2', 'en_cours': '7', 'termine': '1'} | F1 — F1 — à renseigner : 4 élève(s) (66,7 % des réponses traitées)"
+ },
+ {
+  "id": "T10f",
+  "label": "Suivi : 10 élèves présents (absents exclus), compteurs par élève (élève 1 : 4 traitées, 1 non traitée, 0 non évaluée, 13 sans réponse, 5 erreurs), états cohérents, bouton « Reprendre » mène au 1er élève inachevé",
+  "ok": true,
+  "detail": "[1, 'en_cours', [4, 1, 0, 13, 5]] Reprendre : élève n° 1 | 10 présent(s) · 2 absent(s) · non évalués : 2 · en cours : 7 · terminés : 1 · 18 case(s) de réponse par élève"
+ },
+ {
+  "id": "T19a",
+  "label": "Grille modifiée après correction (renommage, fusion, suppression d’erreur, déplacement, suppression d’une question) : v2 créée, v1 identique, TOUTES les réponses identiques",
+  "ok": true,
+  "detail": "[[2, True, False], [1, False, True]]"
+ },
+ {
+  "id": "T19b",
+  "label": "resolveError() (fonction du LOT 2) et le résolveur des écrans donnent exactement les mêmes résultats pour toutes les erreurs enregistrées",
+  "ok": true,
+  "detail": "{\"same\": 9, \"diff\": [], \"n\": 9}"
+ },
+ {
+  "id": "T19c",
+  "label": "Réouverture des corrections de la version 1 : libellés ORIGINAUX exacts + état actuel (P14 fusionnée dans P13 ; F1 renommée avec le nouveau libellé ; P3 déplacée) ; réponses sur la question supprimée listées avec P16/P17 d’origine ; bandeau « version 1 »",
+  "ok": true,
+  "detail": "'Traitée\\nTraitée\\nNon traitée\\nNon évaluée\\nEffacer\\n\\nCorrigée avec la version 1 de la grille (version actuelle : 2). Les libellés sont ceux de la version 1.\\n\\nP13\\nP13 — à renseigner\\ndifficulté\\nP14\\nP14 — à renseigner\\nà confirmer\\nP15\\nP15 — à renseigner\\nà confirmer\\nErreurs attribuées :\\nP13 P13 — à renseigner\\nP14 P14 — à renseigner — fusionnée dans P13 (grille actuelle)' | 'F1 F1 — à renseigner — renommée : « F1 — F1 — signe oublié (renommée) »\\nF2 F2 — à renseigner' | 'P3 P3 — à renseigner — déplacée dans la grille actuelle'"
+ },
+ {
+  "id": "T19d",
+  "label": "Aucun recalcul rétroactif : modifier une réponse de v1 la garde en v1 avec les libellés d’origine ; une nouvelle réponse utilise v2 et le nouveau libellé",
+  "ok": true,
+  "detail": "F1 — F1 — à renseigner | F1 — F1 — signe oublié (renommée) | [1, 3] 2"
+ },
+ {
+  "id": "T19e",
+  "label": "Tableau et synthèse après v2 : codes d’origine dans les cellules anciennes (P13 P14), 17 colonnes ; synthèse : P17 « retirée », P13 « fusion : P14 » (2 élèves, 3 occurrences), compteurs d’élèves inchangés",
+  "ok": true,
+  "detail": "P13 P14 17 39 | 2/3"
+ },
+ {
+  "id": "E01",
+  "label": "Aucune erreur JavaScript inattendue",
+  "ok": true,
+  "detail": ""
+ }
+]

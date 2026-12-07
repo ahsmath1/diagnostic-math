@@ -99,8 +99,8 @@ with sync_playwright() as p:
     record('T03', 'Marquer plusieurs élèves absents', summ.startswith('36 présent(s) · 3 absent(s)'), summ)
 
     # --- T04 absents exclus de la correction ---
-    page.click('#btn-correction'); page.wait_for_selector('#correction-grid .chip')
-    nums = [int(x) for x in page.eval_on_selector_all('#correction-grid .chip', 'els=>els.map(e=>e.dataset.number)')]
+    page.click('#btn-correction'); page.wait_for_selector('#progress-table tbody tr')
+    nums = [int(x) for x in page.eval_on_selector_all('#progress-table tbody tr', 'els=>els.map(e=>e.dataset.number)')]
     record('T04', 'Les absents sont exclus de la liste de correction', len(nums) == 36 and not ({5, 12, 30} & set(nums)), f'{len(nums)} élèves listés')
 
     # --- T17 anonymat dans les écrans de correction/présence ---
@@ -197,7 +197,7 @@ with sync_playwright() as p:
     mp.screenshot(path=f'{HERE}/shot-presence-mobile.png')
     ov2 = mp.evaluate('document.documentElement.scrollWidth - window.innerWidth')
     small = mp.evaluate("[...document.querySelectorAll('#presence-grid .chip, .btn:not(.small), input')].filter(e=>e.getBoundingClientRect().height<44).length")
-    mp.click('#btn-correction'); mp.wait_for_selector('#correction-grid .chip'); mp.screenshot(path=f'{HERE}/shot-correction-mobile.png')
+    mp.click('#btn-correction'); mp.wait_for_selector('#progress-table tbody tr'); mp.screenshot(path=f'{HERE}/shot-correction-mobile.png')
     ov3 = mp.evaluate('document.documentElement.scrollWidth - window.innerWidth')
     record('T16', 'Interface téléphone 375 px : pas de défilement horizontal, cibles tactiles ≥ 44 px, saisie tactile', ov1 <= 0 and ov2 <= 0 and ov3 <= 0 and small == 0, f'débordements={ov1,ov2,ov3}, cibles trop petites={small}')
     m.close()

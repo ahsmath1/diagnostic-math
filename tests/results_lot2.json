@@ -99,7 +99,7 @@
   "id": "V04",
   "label": "Chaque erreur d’une ancienne correction reste retrouvable : libellé d’origine intact ; renommée / déplacée / fusionnée / supprimée résolues correctement",
   "ok": true,
-  "detail": "{\"P1\": {\"orig\": \"P1 — à renseigner\", \"cur\": \"P1 — base négative : signe oublié\", \"merged\": false, \"exists\": true, \"q\": \"753498f9-367d-4580-928d-df9cb09f442f\"}, \"P2\": {\"orig\": \"P2 — à renseigner\", \"cur\": \"P2 — à renseigner\", \"merged\": false, \"exists\": true, \"q\": \"e8a3c620-cdac-444c-8e79-8eaa9f011dc5\""
+  "detail": "{\"P1\": {\"orig\": \"P1 — à renseigner\", \"cur\": \"P1 — base négative : signe oublié\", \"merged\": false, \"exists\": true, \"q\": \"e8caf1b5-becf-4011-aea6-efc5e86bccff\"}, \"P2\": {\"orig\": \"P2 — à renseigner\", \"cur\": \"P2 — à renseigner\", \"merged\": false, \"exists\": true, \"q\": \"4b526a75-15bf-4dea-a9a4-4aa6e303d451\""
  },
  {
   "id": "V05",

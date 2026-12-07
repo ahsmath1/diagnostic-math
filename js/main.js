@@ -4,6 +4,7 @@ import * as R from './roster.js';
 import * as G from './grid.js';
 import { toast, fail, confirmDialog, promptDialog, formDialog, nameCell } from './ui.js';
 import { viewGrid } from './views-grid.js';
+import { viewCorrection, flushWrites } from './views-correction.js';
 import { parseStudentFile } from './importer.js';
 import { buildBackup, validateBackup, restoreBackup, checkIntegrity } from './backup.js';
 
@@ -18,11 +19,12 @@ const routes = [
   [/^#\/classes$/, viewClasses],
   [/^#\/classe\/([^/]+)$/, viewClass],
   [/^#\/controle\/([^/]+)$/, viewExam],
-  [/^#\/correction\/([^/]+)$/, viewCorrection],
+  [/^#\/correction\/([^/]+)(?:\/(tableau|synthese|eleve)(?:\/(\d+))?)?$/, viewCorrection],
   [/^#\/grille\/([^/]+)(?:\/([a-z]+))?$/, viewGrid],
   [/^#\/sauvegarde$/, viewBackup],
 ];
 async function render() {
+  await flushWrites(); // toute saisie en cours est enregistrée avant de recharger un écran : les deux modes lisent toujours l'état à jour
   const hash = location.hash || '#/classes';
   if (!/^#\/controle\//.test(hash)) revealNames = false; // noms masqués dès qu'on quitte l'écran des présences
   for (const [re, fn] of routes) {
@@ -54,7 +56,7 @@ document.addEventListener('rerender', () => current && current());
 let t = null;
 S.events.addEventListener('changed', () => {
   saveState.textContent = 'Enregistré ✓'; saveState.dataset.state = 'saved';
-  clearTimeout(t); t = setTimeout(() => current && !document.querySelector('dialog[open]') && current(), 0);
+  clearTimeout(t); t = setTimeout(() => current && !document.querySelector('dialog[open]') && !app.querySelector('[data-live="1"]') && current(), 0);
 });
 
 /* ---------- Vue : classes ---------- */
@@ -142,7 +144,7 @@ async function importFlow(cls, file) {
 async function viewExam(examId) {
   const exam = await S.getExam(examId); if (!exam) return h('p', {}, 'Contrôle introuvable.');
   const att = await S.listAttendance(examId, exam.classId);
-  const sum = await S.examSummary(examId, exam.classId);
+  const sum = await S.examSummary(examId, exam.classId, { derived: true });
   const names = revealNames ? new Map((await R.listStudentsWithIdentity(exam.classId)).map(s => [s.id, s.name])) : null; // seul accès aux noms hors gestion de classe, sur demande explicite
   return h('section', {},
     h('p', {}, h('a', { href: '#/classe/' + encodeURIComponent(exam.classId) }, '← Classe')),
@@ -150,7 +152,7 @@ async function viewExam(examId) {
     h('p', { class: 'summary', id: 'summary' }, `${sum.present} présent(s) · ${sum.absent} absent(s) · non évalués : ${sum.non_evalue} · en cours : ${sum.en_cours} · terminés : ${sum.termine}`),
     h('div', { class: 'row' },
       h('a', { class: 'btn', id: 'btn-grid', href: '#/grille/' + encodeURIComponent(examId) }, 'Grille diagnostique'),
-      h('a', { class: 'btn primary', id: 'btn-correction', href: '#/correction/' + encodeURIComponent(examId) }, 'Ouvrir la liste de correction'),
+      h('a', { class: 'btn primary', id: 'btn-correction', href: '#/correction/' + encodeURIComponent(examId) }, 'Ouvrir la correction'),
       h('button', { class: 'btn small', id: 'btn-reveal', 'aria-pressed': String(revealNames), onclick: () => { revealNames = !revealNames; current(); } }, revealNames ? 'Masquer les noms' : 'Afficher les noms (présences)')),
     h('p', { class: 'muted' }, 'Touchez un numéro pour basculer présent / absent. Par défaut, tous les élèves sont présents.'),
     h('div', { class: 'grid', id: 'presence-grid' }, att.map(a => h('button', {
@@ -158,18 +160,6 @@ async function viewExam(examId) {
       'aria-label': `Élève ${a.number} : ${a.presence === 'absent' ? 'absent' : 'présent'}`,
       onclick: () => S.setPresence(examId, a.studentId, a.presence === 'absent' ? 'present' : 'absent').catch(fail),
     }, h('span', { class: 'n' }, a.number), names ? h('span', { class: 'name small', dir: 'auto' }, names.get(a.studentId)) : null, h('span', { class: 'tag' }, a.presence === 'absent' ? 'Absent' : 'Présent')))));
-}
-
-/* ---------- Vue : liste de correction (numéros uniquement ; correction détaillée = LOT 3) ---------- */
-async function viewCorrection(examId) {
-  const exam = await S.getExam(examId); if (!exam) return h('p', {}, 'Contrôle introuvable.');
-  const list = await S.correctionList(examId, exam.classId);
-  return h('section', {},
-    h('p', {}, h('a', { href: '#/controle/' + encodeURIComponent(examId) }, '← Présences')),
-    h('h2', {}, 'Liste de correction'), h('p', { class: 'muted', dir: 'auto' }, exam.title),
-    h('p', { class: 'muted' }, 'Seuls les élèves présents sont listés, identifiés par leur numéro. La saisie des erreurs sera ajoutée au LOT 3.'),
-    h('div', { class: 'grid', id: 'correction-grid' }, list.map(s => h('div', { class: 'chip status-' + s.correctionStatus, dataset: { number: s.number, status: s.correctionStatus } },
-      h('span', { class: 'n' }, s.number), h('span', { class: 'tag' }, S.CORRECTION_LABELS[s.correctionStatus])))));
 }
 
 /* ---------- Vue : sauvegarde ---------- */

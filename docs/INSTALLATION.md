@@ -12,8 +12,8 @@ Dossier de fichiers statiques : aucune compilation, aucun serveur de base de don
 ## Téléphone / hors ligne
 Hébergez le dossier en HTTPS (GitHub Pages, Netlify…), ouvrez l'adresse une fois en ligne, puis « Ajouter à l'écran d'accueil ». Ensuite tout fonctionne sans connexion, y compris le chargement de la grille pilote.
 
-## Mise à jour depuis le LOT 1
-Remplacez les fichiers puis rechargez la page **deux fois**. La base de données passe automatiquement en version 2 sans perte (testé). Une sauvegarde du LOT 1 se restaure dans le LOT 2.
+## Mise à jour depuis le LOT 1 ou le LOT 2
+Remplacez les fichiers puis rechargez la page **deux fois**. La base (version 2) n'a pas changé de structure au LOT 3 : toutes vos données sont conservées (testé : migration LOT 1 → v2, sauvegardes LOT 1 et LOT 2 restaurables).
 
 ## Important
 - Les données restent **dans le navigateur de l'appareil** (IndexedDB) et ne sont envoyées nulle part.

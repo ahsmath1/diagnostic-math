@@ -1,0 +1,68 @@
+[
+ {
+  "id": "T20a",
+  "label": "Aucun nom (ni caractère arabe) dans le HTML, le texte, les attributs des 5 écrans de correction (suivi, individuel, tableau, fenêtre de cellule, synthèse) ; aucun bouton « afficher les noms »",
+  "ok": true,
+  "detail": "[('suivi', True), ('tableau', True), ('synthèse', True), ('individuel', True), ('fenêtre de cellule', True)]"
+ },
+ {
+  "id": "T20b",
+  "label": "Données exportées : matrice CSV (numéros uniquement), données des écrans (correctionData), sauvegarde : les noms n’existent que dans le magasin « identities » ; corrections, grilles, contrôles sans nom",
+  "ok": true,
+  "detail": "CSV ok=True, correctionData ok=True, sauvegarde ok=True (39 identités isolées)"
+ },
+ {
+  "id": "T20c",
+  "label": "Restrictions d’accès aux identités : aucun module de correction n’atteint roster.js / identities.js (graphe d’imports complet, y compris indirect) ; aucune fonction exportée ne manipule un nom ; identities.js, roster.js et crypto-vault.js strictement inchangés depuis le LOT 2 ; chiffrement non activé",
+  "ok": true,
+  "detail": "chemins interdits={}, fichiers inchangés=True"
+ },
+ {
+  "id": "T22a",
+  "label": "Hors ligne (service worker actif) : correction individuelle + tableau + synthèse ; fermeture de l’onglet puis réouverture hors ligne : données identiques, cases restaurées",
+  "ok": true,
+  "detail": "SW=True traitee 1 non_traitee C9"
+ },
+ {
+  "id": "G04",
+  "label": "Modifications rapides : 35 clics enchaînés sans pause, état en base = état affiché ; aucun doublon d’enregistrement (identifiants et élèves uniques)",
+  "ok": true,
+  "detail": "7 cochées ; enregistrements [9, 9, 9]"
+ },
+ {
+  "id": "G05",
+  "label": "Sauvegarde : les corrections et toutes les versions de grille sont dans l’export ; après suppression puis restauration : base identique, intégrité sans anomalie, corrections relues à l’écran",
+  "ok": true,
+  "detail": "98 réponses exportées ; intégrité=[]"
+ },
+ {
+  "id": "E01",
+  "label": "Aucune erreur JavaScript inattendue",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "id": "T21a",
+  "label": "Écran 375 px, tactile : correction individuelle (touches sur état et erreurs enregistrées, cibles ≥ 44 px, cases à cocher ≥ 24 px) sans débordement horizontal",
+  "ok": true,
+  "detail": "cochées par tap=['F2', 'F5'], cibles trop petites=0, case=24px, débordement=0"
+ },
+ {
+  "id": "T21b",
+  "label": "Tableau sur 375 px : défilement horizontal ET vertical dans le tableau seul, première colonne (numéro) et en-têtes fixes pendant le défilement, cellules ≥ 44 × 48 px, page sans débordement",
+  "ok": true,
+  "detail": "{\"h1\": 38, \"leak\": 0, \"canX\": true, \"canY\": true, \"sx\": 420, \"sy\": 260, \"colDelta\": 1, \"headDelta\": 1, \"numVisible\": true, \"minH\": 48, \"minW\": 56}"
+ },
+ {
+  "id": "T21c",
+  "label": "Fenêtre de cellule sur 375 px : contenue dans l’écran, boutons ≥ 44 px, correction par tap enregistrée (C13) ; suivi et synthèse sans débordement",
+  "ok": true,
+  "detail": "fit=True, petits=0, cellule=C13, débordements=(0, 0)"
+ },
+ {
+  "id": "E02c",
+  "label": "Les 4 écrans de correction fonctionnent sous la CSP stricte réelle (aucun script inline, aucun eval)",
+  "ok": true,
+  "detail": ""
+ }
+]

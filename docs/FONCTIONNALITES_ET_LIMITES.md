@@ -1,25 +1,26 @@
-# Fonctionnalités réalisées et limitations — LOT 2
+# Fonctionnalités réalisées et limitations — LOT 3
 
-## Réalisé et testé
-1. **Gestion des contrôles** : créer vide, depuis un modèle JSON ou la grille pilote ; renommer, dupliquer (structure seule), archiver/restaurer.
-2. **Exercices, questions, sous-questions** : création, modification, suppression, réorganisation ; points décimaux ; contrôle de cohérence des totaux ; marquage « À vérifier ».
-3. **Compétences** sans nombre prédéfini, liées aux questions (plusieurs par question) et aux erreurs.
-4. **Banque d'erreurs** : identifiant stable, code modifiable, intitulé, description, question (et sous-question), compétence, domaine, interprétation, remédiation, origine (anticipée / imprévue) ; ajout, modification, déplacement, suppression, fusion (les corrections qui citaient une erreur fusionnée restent valides), import CSV, filtres.
-5. **Qualification** : ponctuelle / difficulté de maîtrise / À confirmer ; individuelle ou groupée ; suggestion automatique sans effet avant validation.
-6. **Grille pilote 2AC** chargée depuis un fichier de données : 5 exercices, 13 questions, 7 sous-questions, 13 compétences, 64 erreurs (F1–F6, P1–P19, C1–C21, EQ1–EQ11, S1–S7), 20 points.
-7. **Versions** : copie à l'écriture, versions figées immuables, journal, différences, intégrité contrôlée ; sauvegarde/restauration incluant grilles et corrections (schéma v2, sauvegardes v1 restaurables) ; migration automatique depuis le LOT 1.
-8. **Socle de données de la correction** (`setAnswer`, `resolveError`) avec règles : pas d'erreur pour un absent, pas d'erreur sur une question non traitée/non évaluée, erreur inconnue refusée. Aucune interface de saisie (LOT 3).
-9. **Sécurité** : séparation stricte des identités vérifiée par test statique ; masquage automatique des noms (navigation, arrière-plan) ; primitives de chiffrement testées ; étude dans `SECURITE_IDENTITES.md`.
+## Réalisées et testées
+**A. Correction individuelle** : identification (contrôle, classe, n°, présence, état, progression), navigation (précédent/suivant sans les absents, accès direct, retour), grille dans son organisation (exercices, questions, sous-questions, énoncés, points), trois états par case (traitée / non traitée / non évaluée) modifiables, sélection multiple d'erreurs avec code, libellé, description, remédiation et recherche, enregistrement automatique avec indicateur, terminer/rouvrir.
+**B. Correction collective** : tableau élèves × cases réelles du contrôle, cellule cliquable → fenêtre compacte (état, erreurs, valider / valider et suivant), filtre par exercice, export CSV (numéros), colonne des numéros et en-têtes fixes, défilement horizontal/vertical, cibles tactiles ≥ 44 px, synchronisation avec l'individuel (mêmes fonctions de stockage).
+**C. Suivi** : compteurs par élève, états cohérents avec les données, « Reprendre ».
+**D. Synthèse** : effectifs ; par question ; par erreur (fréquence, % des réponses traitées, classement, qualification) ; par compétence (indicateurs explicitement définis) ; difficultés collectives les plus fréquentes ; définitions affichées ; absents exclus.
+**E. Historique** : corrections liées à leur version ; libellés d'origine via `resolveError` ; fusions, renommages, déplacements, suppressions signalés ; aucun recalcul rétroactif.
+**F. Sécurité** : séparation des identités préservée et vérifiée (voir rapport de sécurité).
+**G. Persistance** : reprise après fermeture, corrections dans les sauvegardes et restaurations, hors ligne, aucun doublon, écritures concurrentes sans perte.
 
-## Limites et points à traiter
-- **Contenu de la grille pilote** : seules les plages de codes et les domaines m'ont été transmis. Les 64 erreurs portent un intitulé « Fx — à renseigner » et la qualification « À confirmer » ; je n'ai rien inventé. Pour charger vos libellés validés : fournissez la grille (texte ou tableau), ou saisissez-la en CSV (import prévu).
-- **Exercice 1** : l'énoncé annonce « deux cas » mais le scan n'en montre qu'un : marqué « à vérifier ». **Exercice 2 B, 1re expression** : masquée, non inventée, marquée « à vérifier ».
-- **Pas encore d'interface de correction ni de tableau global** (LOT 3). Une correction faite sous une ancienne version devra être affichée par le LOT 3 via sa version d'origine (`resolveError`).
-- Toute modification d'une grille utilisée crée une nouvelle version complète, même pour une simple faute de frappe (choix de sécurité).
-- Supprimer une question retire aussi ses erreurs de la grille courante (confirmation demandée) ; si la version n'était pas figée, aucune copie n'est conservée.
-- Pas de glisser-déposer (boutons ↑ ↓) ; une question ne peut pas être déplacée vers un autre exercice (les erreurs, si).
-- Une erreur n'a qu'une compétence principale ; une question peut en avoir plusieurs.
-- Mathématiques en texte Unicode (1/3, x², √) : lisible, sans mise en forme de fractions.
-- **Chiffrement et code d'accès non activés** (préparés et étudiés) ; la sauvegarde exportée contient encore les noms en clair.
-- Testé sous Chromium ; téléphone émulé ; Safari/iOS non testé.
-- Mise à jour depuis le LOT 1 : un à deux rechargements nécessaires.
+## Non réalisé / hors périmètre
+- Chiffrement et code d'accès aux identités (reporté à un lot dédié, comme demandé).
+- Taux de maîtrise par compétence : volontairement **non calculé** (aucun critère de réussite enregistré).
+- Export de la synthèse (seule la matrice de correction s'exporte) ; impression/PDF de la synthèse.
+- Annuler/rétablir ; raccourcis clavier ; marquage « toute la copie non traitée » en un clic (seulement par question à sous-questions).
+
+## Limitations connues
+- Les intitulés des 64 erreurs du pilote sont toujours « à renseigner » (non fournis) ; ils s'affichent sous la forme « F1 — à renseigner ».
+- Mathématiques en texte Unicode (1/3, x², √) : pas de mise en forme de fractions.
+- Complétude mesurée sur la **grille courante** : ajouter une question après qu'un élève a été « terminé » le repasse « en cours » (comportement voulu).
+- Une erreur déplacée dans la grille est comptée dans la synthèse sous sa question **actuelle** ; la correction elle-même n'est pas modifiée.
+- La qualification affichée en synthèse est celle de la grille courante.
+- Deux onglets ouverts : les écritures ne se perdent pas (transaction atomique), mais l'écran d'un onglet n'est rafraîchi qu'à sa prochaine navigation.
+- Testé sous Chromium ; téléphone émulé ; Safari/iOS non testé ; classe testée : 39 élèves × 18 cases.
+- Mise à jour depuis le LOT 2 : un à deux rechargements de la page.
