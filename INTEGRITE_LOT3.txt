@@ -1,0 +1,28 @@
+INTÉGRITÉ DU CODE DU LOT 3 — phase de préparation (aucune modification du code)
+
+Référence : empreintes SHA-256 calculées sur diagnostic-maths-lot3.zip au début de la phase.
+Résultat    : IDENTIQUE : les 22 fichiers de l'application sont strictement identiques à ceux livrés dans diagnostic-maths-lot3.zip (comparaison SHA-256 faite à la fin de cette phase).
+
+Empreintes (fichiers de l'application) :
+f3140ecace2891bc99e001c0634bd07a0159746400185f0e3fe0d7e7eac84528  css/app.css
+90b37554738f0d40c2c58a1280deb95dcc89ba080ce52fbec5649d41106b04bc  data/grille-pilote-2ac.json
+aa0e976585baecab923f467a5b4f0772f24a1aed76a98a27c6798beb7b99c366  icons/icon.svg
+95c600e1deb34ad622f6857a3b114314cb0f17466e1aaad226264c818111286b  index.html
+d71ea11cdeaafb42f9369b99402e9b754f4223d2d1a64ccd5b662035fb472837  js/analysis.js
+9133e4ca43ae867dbeeec8548c0d851b2323a281d24038dab018e062dfcaa8f7  js/backup.js
+2b22083020e5c158929b83eb4270d105521a55b5d4d6f06bf7387949427a8a81  js/crypto-vault.js
+5f2cdf2d9b5dbacaa5b10bad8d1e271c71be6956b1c05f64e9ee8a89b4ea9347  js/db.js
+17e25aa1878813f5772dee635f21e2cd438ae55ec6af83817bd551ddce318a03  js/events.js
+34449f0e92fd3597e96824777a06a9fe9dff5a520e303758d5eee1bf353e796b  js/grid.js
+9af2073d13c57f7c5e4c9b431f1b58d3a81d535b4b4d38c4f380f2531151a26a  js/identities.js
+57365e510a28be19f7d5e04a9f50d14a03ccbadf94f98e50a2fd179a22fae79e  js/importer.js
+f152247bfc8e1cf274b90427f3b3aa159fe2984107a41f24dc0cc7b6f4fcc83a  js/main.js
+480743912d44d34f4962ac5c0a7c6a9144c48c9b8cdc802845979a0d3de21d3d  js/roster.js
+56c44af92598014cca7a4951d6bb3382c12197779b183741ec63d0699d6f60e2  js/store.js
+bb583a5d39df15b852e9be6b0fbd2ab8a87ddcf23991f9bb0983452ada41c180  js/ui.js
+ec0291d4adb862ec7f928b6e37805fc6b3d95ab7005e74dbe40f366808d79990  js/util.js
+9bfda28fc081354cfadbd3243c6e18918c16a17af55096dd04dd96716b7f8fa5  js/views-correction.js
+d7b16d2c0ed63cdc69912fc8add436cdb9ca668ced022bcc8653b5e8cae5272d  js/views-grid.js
+2c4f8065657b91e224b4056682936095796ee0e3cf7c455441b8e6a4b6074135  js/xlsx-reader.js
+ccc2437a7c414470ee7e19dc1c683e7f42d613021bbb5e0733e59fb30c018259  manifest.webmanifest
+0640cb6bddbdabe71121312066b7deae70bad33c1ddd522ec121b87479957fc4  sw.js

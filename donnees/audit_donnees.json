@@ -1,0 +1,1107 @@
+{
+ "sha": "90b37554738f0d40c2c58a1280deb95dcc89ba080ce52fbec5649d41106b04bc",
+ "errors": [
+  {
+   "code": "F1",
+   "ex": "Exercice 1 — Fractions",
+   "qref": "1.1",
+   "qlabel": "Q1",
+   "qtxt": "Cocher la bonne réponse dans les deux cas suivants. Amina a préparé une tarte et en a offert 1/3 à sa voisine Karima. Karima a mangé 2/5 de la part qu'elle a reçue. La fraction de la tarte mangée par Karima est égale à : ☐ 1/3 + 2/5   ☐ −1/3 + 2/5   ☐ 1/3 × 2/5   ☐ 1/3 × 5/2",
+   "subs": [],
+   "comp": "Fractions",
+   "domain": "Fractions",
+   "qual": "a_confirmer",
+   "title": "F1 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "F2",
+   "ex": "Exercice 1 — Fractions",
+   "qref": "1.1",
+   "qlabel": "Q1",
+   "qtxt": "Cocher la bonne réponse dans les deux cas suivants. Amina a préparé une tarte et en a offert 1/3 à sa voisine Karima. Karima a mangé 2/5 de la part qu'elle a reçue. La fraction de la tarte mangée par Karima est égale à : ☐ 1/3 + 2/5   ☐ −1/3 + 2/5   ☐ 1/3 × 2/5   ☐ 1/3 × 5/2",
+   "subs": [],
+   "comp": "Fractions",
+   "domain": "Fractions",
+   "qual": "a_confirmer",
+   "title": "F2 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "F3",
+   "ex": "Exercice 1 — Fractions",
+   "qref": "1.1",
+   "qlabel": "Q1",
+   "qtxt": "Cocher la bonne réponse dans les deux cas suivants. Amina a préparé une tarte et en a offert 1/3 à sa voisine Karima. Karima a mangé 2/5 de la part qu'elle a reçue. La fraction de la tarte mangée par Karima est égale à : ☐ 1/3 + 2/5   ☐ −1/3 + 2/5   ☐ 1/3 × 2/5   ☐ 1/3 × 5/2",
+   "subs": [],
+   "comp": "Fractions",
+   "domain": "Fractions",
+   "qual": "a_confirmer",
+   "title": "F3 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "F4",
+   "ex": "Exercice 1 — Fractions",
+   "qref": "1.1",
+   "qlabel": "Q1",
+   "qtxt": "Cocher la bonne réponse dans les deux cas suivants. Amina a préparé une tarte et en a offert 1/3 à sa voisine Karima. Karima a mangé 2/5 de la part qu'elle a reçue. La fraction de la tarte mangée par Karima est égale à : ☐ 1/3 + 2/5   ☐ −1/3 + 2/5   ☐ 1/3 × 2/5   ☐ 1/3 × 5/2",
+   "subs": [],
+   "comp": "Fractions",
+   "domain": "Fractions",
+   "qual": "a_confirmer",
+   "title": "F4 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "F5",
+   "ex": "Exercice 1 — Fractions",
+   "qref": "1.1",
+   "qlabel": "Q1",
+   "qtxt": "Cocher la bonne réponse dans les deux cas suivants. Amina a préparé une tarte et en a offert 1/3 à sa voisine Karima. Karima a mangé 2/5 de la part qu'elle a reçue. La fraction de la tarte mangée par Karima est égale à : ☐ 1/3 + 2/5   ☐ −1/3 + 2/5   ☐ 1/3 × 2/5   ☐ 1/3 × 5/2",
+   "subs": [],
+   "comp": "Fractions",
+   "domain": "Fractions",
+   "qual": "a_confirmer",
+   "title": "F5 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "F6",
+   "ex": "Exercice 1 — Fractions",
+   "qref": "1.1",
+   "qlabel": "Q1",
+   "qtxt": "Cocher la bonne réponse dans les deux cas suivants. Amina a préparé une tarte et en a offert 1/3 à sa voisine Karima. Karima a mangé 2/5 de la part qu'elle a reçue. La fraction de la tarte mangée par Karima est égale à : ☐ 1/3 + 2/5   ☐ −1/3 + 2/5   ☐ 1/3 × 2/5   ☐ 1/3 × 5/2",
+   "subs": [],
+   "comp": "Fractions",
+   "domain": "Fractions",
+   "qual": "a_confirmer",
+   "title": "F6 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P1",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.1",
+   "qlabel": "A",
+   "qtxt": "Calculer les puissances suivantes : a) 3⁴ ; b) (−4)³ ; c) (−1,2)² ; d) (1/2)⁴ ; e) (−3/4)³",
+   "subs": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "comp": "Puissances",
+   "domain": "Puissances",
+   "qual": "a_confirmer",
+   "title": "P1 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P2",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.1",
+   "qlabel": "A",
+   "qtxt": "Calculer les puissances suivantes : a) 3⁴ ; b) (−4)³ ; c) (−1,2)² ; d) (1/2)⁴ ; e) (−3/4)³",
+   "subs": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "comp": "Puissances",
+   "domain": "Puissances",
+   "qual": "a_confirmer",
+   "title": "P2 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P3",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.1",
+   "qlabel": "A",
+   "qtxt": "Calculer les puissances suivantes : a) 3⁴ ; b) (−4)³ ; c) (−1,2)² ; d) (1/2)⁴ ; e) (−3/4)³",
+   "subs": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "comp": "Puissances",
+   "domain": "Puissances",
+   "qual": "a_confirmer",
+   "title": "P3 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P4",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.1",
+   "qlabel": "A",
+   "qtxt": "Calculer les puissances suivantes : a) 3⁴ ; b) (−4)³ ; c) (−1,2)² ; d) (1/2)⁴ ; e) (−3/4)³",
+   "subs": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "comp": "Puissances",
+   "domain": "Puissances",
+   "qual": "a_confirmer",
+   "title": "P4 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P5",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.1",
+   "qlabel": "A",
+   "qtxt": "Calculer les puissances suivantes : a) 3⁴ ; b) (−4)³ ; c) (−1,2)² ; d) (1/2)⁴ ; e) (−3/4)³",
+   "subs": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "comp": "Puissances",
+   "domain": "Puissances",
+   "qual": "a_confirmer",
+   "title": "P5 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P6",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.1",
+   "qlabel": "A",
+   "qtxt": "Calculer les puissances suivantes : a) 3⁴ ; b) (−4)³ ; c) (−1,2)² ; d) (1/2)⁴ ; e) (−3/4)³",
+   "subs": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "comp": "Puissances",
+   "domain": "Puissances",
+   "qual": "a_confirmer",
+   "title": "P6 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P7",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.1",
+   "qlabel": "A",
+   "qtxt": "Calculer les puissances suivantes : a) 3⁴ ; b) (−4)³ ; c) (−1,2)² ; d) (1/2)⁴ ; e) (−3/4)³",
+   "subs": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "comp": "Puissances",
+   "domain": "Puissances",
+   "qual": "a_confirmer",
+   "title": "P7 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P8",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.2",
+   "qlabel": "B",
+   "qtxt": "Écrire sous forme d'une puissance les produits suivants : a) [Expression partiellement masquée dans le scan — à saisir manuellement] ; b) 3 × 3 × 27",
+   "subs": [
+    "a",
+    "b"
+   ],
+   "comp": "Produits de puissances",
+   "domain": "Produits de puissances",
+   "qual": "a_confirmer",
+   "title": "P8 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P9",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.2",
+   "qlabel": "B",
+   "qtxt": "Écrire sous forme d'une puissance les produits suivants : a) [Expression partiellement masquée dans le scan — à saisir manuellement] ; b) 3 × 3 × 27",
+   "subs": [
+    "a",
+    "b"
+   ],
+   "comp": "Produits de puissances",
+   "domain": "Produits de puissances",
+   "qual": "a_confirmer",
+   "title": "P9 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P10",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.2",
+   "qlabel": "B",
+   "qtxt": "Écrire sous forme d'une puissance les produits suivants : a) [Expression partiellement masquée dans le scan — à saisir manuellement] ; b) 3 × 3 × 27",
+   "subs": [
+    "a",
+    "b"
+   ],
+   "comp": "Produits de puissances",
+   "domain": "Produits de puissances",
+   "qual": "a_confirmer",
+   "title": "P10 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P11",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.2",
+   "qlabel": "B",
+   "qtxt": "Écrire sous forme d'une puissance les produits suivants : a) [Expression partiellement masquée dans le scan — à saisir manuellement] ; b) 3 × 3 × 27",
+   "subs": [
+    "a",
+    "b"
+   ],
+   "comp": "Produits de puissances",
+   "domain": "Produits de puissances",
+   "qual": "a_confirmer",
+   "title": "P11 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P12",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.2",
+   "qlabel": "B",
+   "qtxt": "Écrire sous forme d'une puissance les produits suivants : a) [Expression partiellement masquée dans le scan — à saisir manuellement] ; b) 3 × 3 × 27",
+   "subs": [
+    "a",
+    "b"
+   ],
+   "comp": "Produits de puissances",
+   "domain": "Produits de puissances",
+   "qual": "a_confirmer",
+   "title": "P12 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P13",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.3",
+   "qlabel": "C",
+   "qtxt": "Calculer la racine carrée : √169",
+   "subs": [],
+   "comp": "Racine carrée",
+   "domain": "Racine carrée",
+   "qual": "a_confirmer",
+   "title": "P13 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P14",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.3",
+   "qlabel": "C",
+   "qtxt": "Calculer la racine carrée : √169",
+   "subs": [],
+   "comp": "Racine carrée",
+   "domain": "Racine carrée",
+   "qual": "a_confirmer",
+   "title": "P14 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P15",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.3",
+   "qlabel": "C",
+   "qtxt": "Calculer la racine carrée : √169",
+   "subs": [],
+   "comp": "Racine carrée",
+   "domain": "Racine carrée",
+   "qual": "a_confirmer",
+   "title": "P15 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P16",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.4",
+   "qlabel": "D",
+   "qtxt": "Résoudre l'équation suivante : x² = 36",
+   "subs": [],
+   "comp": "Équation",
+   "domain": "Équation",
+   "qual": "a_confirmer",
+   "title": "P16 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P17",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.4",
+   "qlabel": "D",
+   "qtxt": "Résoudre l'équation suivante : x² = 36",
+   "subs": [],
+   "comp": "Équation",
+   "domain": "Équation",
+   "qual": "a_confirmer",
+   "title": "P17 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P18",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.4",
+   "qlabel": "D",
+   "qtxt": "Résoudre l'équation suivante : x² = 36",
+   "subs": [],
+   "comp": "Équation",
+   "domain": "Équation",
+   "qual": "a_confirmer",
+   "title": "P18 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "P19",
+   "ex": "Exercice 2 — Puissances, racine carrée, équation",
+   "qref": "2.4",
+   "qlabel": "D",
+   "qtxt": "Résoudre l'équation suivante : x² = 36",
+   "subs": [],
+   "comp": "Équation",
+   "domain": "Équation",
+   "qual": "a_confirmer",
+   "title": "P19 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C1",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.1",
+   "qlabel": "A",
+   "qtxt": "Déterminer le degré du polynôme suivant : 13x² − 8y + 5",
+   "subs": [],
+   "comp": "Degré du polynôme",
+   "domain": "Degré du polynôme",
+   "qual": "a_confirmer",
+   "title": "C1 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C2",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.1",
+   "qlabel": "A",
+   "qtxt": "Déterminer le degré du polynôme suivant : 13x² − 8y + 5",
+   "subs": [],
+   "comp": "Degré du polynôme",
+   "domain": "Degré du polynôme",
+   "qual": "a_confirmer",
+   "title": "C2 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C3",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.1",
+   "qlabel": "A",
+   "qtxt": "Déterminer le degré du polynôme suivant : 13x² − 8y + 5",
+   "subs": [],
+   "comp": "Degré du polynôme",
+   "domain": "Degré du polynôme",
+   "qual": "a_confirmer",
+   "title": "C3 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C4",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.2",
+   "qlabel": "B",
+   "qtxt": "Réduire le polynôme suivant : 12x + 6y − 4x − 11y + 3",
+   "subs": [],
+   "comp": "Réduction",
+   "domain": "Réduction",
+   "qual": "a_confirmer",
+   "title": "C4 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C5",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.2",
+   "qlabel": "B",
+   "qtxt": "Réduire le polynôme suivant : 12x + 6y − 4x − 11y + 3",
+   "subs": [],
+   "comp": "Réduction",
+   "domain": "Réduction",
+   "qual": "a_confirmer",
+   "title": "C5 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C6",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.2",
+   "qlabel": "B",
+   "qtxt": "Réduire le polynôme suivant : 12x + 6y − 4x − 11y + 3",
+   "subs": [],
+   "comp": "Réduction",
+   "domain": "Réduction",
+   "qual": "a_confirmer",
+   "title": "C6 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C7",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.2",
+   "qlabel": "B",
+   "qtxt": "Réduire le polynôme suivant : 12x + 6y − 4x − 11y + 3",
+   "subs": [],
+   "comp": "Réduction",
+   "domain": "Réduction",
+   "qual": "a_confirmer",
+   "title": "C7 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C8",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.2",
+   "qlabel": "B",
+   "qtxt": "Réduire le polynôme suivant : 12x + 6y − 4x − 11y + 3",
+   "subs": [],
+   "comp": "Réduction",
+   "domain": "Réduction",
+   "qual": "a_confirmer",
+   "title": "C8 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C9",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.3",
+   "qlabel": "C",
+   "qtxt": "Effectuer l'addition suivante : (5y² + 2x) + (4y² − 7x)",
+   "subs": [],
+   "comp": "Addition",
+   "domain": "Addition",
+   "qual": "a_confirmer",
+   "title": "C9 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C10",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.3",
+   "qlabel": "C",
+   "qtxt": "Effectuer l'addition suivante : (5y² + 2x) + (4y² − 7x)",
+   "subs": [],
+   "comp": "Addition",
+   "domain": "Addition",
+   "qual": "a_confirmer",
+   "title": "C10 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C11",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.3",
+   "qlabel": "C",
+   "qtxt": "Effectuer l'addition suivante : (5y² + 2x) + (4y² − 7x)",
+   "subs": [],
+   "comp": "Addition",
+   "domain": "Addition",
+   "qual": "a_confirmer",
+   "title": "C11 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C12",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.3",
+   "qlabel": "C",
+   "qtxt": "Effectuer l'addition suivante : (5y² + 2x) + (4y² − 7x)",
+   "subs": [],
+   "comp": "Addition",
+   "domain": "Addition",
+   "qual": "a_confirmer",
+   "title": "C12 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C13",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.4",
+   "qlabel": "D",
+   "qtxt": "Effectuer la multiplication suivante : (3/5)x × (−4x)",
+   "subs": [],
+   "comp": "Multiplication",
+   "domain": "Multiplication",
+   "qual": "a_confirmer",
+   "title": "C13 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C14",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.4",
+   "qlabel": "D",
+   "qtxt": "Effectuer la multiplication suivante : (3/5)x × (−4x)",
+   "subs": [],
+   "comp": "Multiplication",
+   "domain": "Multiplication",
+   "qual": "a_confirmer",
+   "title": "C14 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C15",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.4",
+   "qlabel": "D",
+   "qtxt": "Effectuer la multiplication suivante : (3/5)x × (−4x)",
+   "subs": [],
+   "comp": "Multiplication",
+   "domain": "Multiplication",
+   "qual": "a_confirmer",
+   "title": "C15 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C16",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.4",
+   "qlabel": "D",
+   "qtxt": "Effectuer la multiplication suivante : (3/5)x × (−4x)",
+   "subs": [],
+   "comp": "Multiplication",
+   "domain": "Multiplication",
+   "qual": "a_confirmer",
+   "title": "C16 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C17",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.5",
+   "qlabel": "E",
+   "qtxt": "Effectuer la multiplication suivante : (3x + 2)(2x + 1)",
+   "subs": [],
+   "comp": "Développement",
+   "domain": "Développement",
+   "qual": "a_confirmer",
+   "title": "C17 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C18",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.5",
+   "qlabel": "E",
+   "qtxt": "Effectuer la multiplication suivante : (3x + 2)(2x + 1)",
+   "subs": [],
+   "comp": "Développement",
+   "domain": "Développement",
+   "qual": "a_confirmer",
+   "title": "C18 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C19",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.5",
+   "qlabel": "E",
+   "qtxt": "Effectuer la multiplication suivante : (3x + 2)(2x + 1)",
+   "subs": [],
+   "comp": "Développement",
+   "domain": "Développement",
+   "qual": "a_confirmer",
+   "title": "C19 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C20",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.5",
+   "qlabel": "E",
+   "qtxt": "Effectuer la multiplication suivante : (3x + 2)(2x + 1)",
+   "subs": [],
+   "comp": "Développement",
+   "domain": "Développement",
+   "qual": "a_confirmer",
+   "title": "C20 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "C21",
+   "ex": "Exercice 3 — Polynômes",
+   "qref": "3.5",
+   "qlabel": "E",
+   "qtxt": "Effectuer la multiplication suivante : (3x + 2)(2x + 1)",
+   "subs": [],
+   "comp": "Développement",
+   "domain": "Développement",
+   "qual": "a_confirmer",
+   "title": "C21 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "EQ1",
+   "ex": "Exercice 4 — Mise en équation",
+   "qref": "4.1",
+   "qlabel": "A",
+   "qtxt": "Nadia a des pièces de 2 DH et des pièces de 5 DH. La somme du double du nombre de pièces de 2 DH et du triple de celui des pièces de 5 DH est égale à 26. Soit x le nombre de pièces de 2 DH et y le nombre de pièces de 5 DH. Traduire cette situation par une équation du premier degré à deux inconnues.",
+   "subs": [],
+   "comp": "Traduction d'une situation",
+   "domain": "Traduction d'une situation",
+   "qual": "a_confirmer",
+   "title": "EQ1 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "EQ2",
+   "ex": "Exercice 4 — Mise en équation",
+   "qref": "4.1",
+   "qlabel": "A",
+   "qtxt": "Nadia a des pièces de 2 DH et des pièces de 5 DH. La somme du double du nombre de pièces de 2 DH et du triple de celui des pièces de 5 DH est égale à 26. Soit x le nombre de pièces de 2 DH et y le nombre de pièces de 5 DH. Traduire cette situation par une équation du premier degré à deux inconnues.",
+   "subs": [],
+   "comp": "Traduction d'une situation",
+   "domain": "Traduction d'une situation",
+   "qual": "a_confirmer",
+   "title": "EQ2 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "EQ3",
+   "ex": "Exercice 4 — Mise en équation",
+   "qref": "4.1",
+   "qlabel": "A",
+   "qtxt": "Nadia a des pièces de 2 DH et des pièces de 5 DH. La somme du double du nombre de pièces de 2 DH et du triple de celui des pièces de 5 DH est égale à 26. Soit x le nombre de pièces de 2 DH et y le nombre de pièces de 5 DH. Traduire cette situation par une équation du premier degré à deux inconnues.",
+   "subs": [],
+   "comp": "Traduction d'une situation",
+   "domain": "Traduction d'une situation",
+   "qual": "a_confirmer",
+   "title": "EQ3 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "EQ4",
+   "ex": "Exercice 4 — Mise en équation",
+   "qref": "4.1",
+   "qlabel": "A",
+   "qtxt": "Nadia a des pièces de 2 DH et des pièces de 5 DH. La somme du double du nombre de pièces de 2 DH et du triple de celui des pièces de 5 DH est égale à 26. Soit x le nombre de pièces de 2 DH et y le nombre de pièces de 5 DH. Traduire cette situation par une équation du premier degré à deux inconnues.",
+   "subs": [],
+   "comp": "Traduction d'une situation",
+   "domain": "Traduction d'une situation",
+   "qual": "a_confirmer",
+   "title": "EQ4 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "EQ5",
+   "ex": "Exercice 4 — Mise en équation",
+   "qref": "4.1",
+   "qlabel": "A",
+   "qtxt": "Nadia a des pièces de 2 DH et des pièces de 5 DH. La somme du double du nombre de pièces de 2 DH et du triple de celui des pièces de 5 DH est égale à 26. Soit x le nombre de pièces de 2 DH et y le nombre de pièces de 5 DH. Traduire cette situation par une équation du premier degré à deux inconnues.",
+   "subs": [],
+   "comp": "Traduction d'une situation",
+   "domain": "Traduction d'une situation",
+   "qual": "a_confirmer",
+   "title": "EQ5 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "EQ6",
+   "ex": "Exercice 4 — Mise en équation",
+   "qref": "4.1",
+   "qlabel": "A",
+   "qtxt": "Nadia a des pièces de 2 DH et des pièces de 5 DH. La somme du double du nombre de pièces de 2 DH et du triple de celui des pièces de 5 DH est égale à 26. Soit x le nombre de pièces de 2 DH et y le nombre de pièces de 5 DH. Traduire cette situation par une équation du premier degré à deux inconnues.",
+   "subs": [],
+   "comp": "Traduction d'une situation",
+   "domain": "Traduction d'une situation",
+   "qual": "a_confirmer",
+   "title": "EQ6 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "EQ7",
+   "ex": "Exercice 4 — Mise en équation",
+   "qref": "4.2",
+   "qlabel": "B",
+   "qtxt": "Nadia a des pièces de 2 DH et des pièces de 5 DH. La somme du double du nombre de pièces de 2 DH et du triple de celui des pièces de 5 DH est égale à 26. Soit x le nombre de pièces de 2 DH et y le nombre de pièces de 5 DH. Calculer la valeur de y pour x = 3 dans l'équation : 3x + 4y = 8",
+   "subs": [],
+   "comp": "Calcul d'une inconnue",
+   "domain": "Calcul d'une inconnue",
+   "qual": "a_confirmer",
+   "title": "EQ7 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "EQ8",
+   "ex": "Exercice 4 — Mise en équation",
+   "qref": "4.2",
+   "qlabel": "B",
+   "qtxt": "Nadia a des pièces de 2 DH et des pièces de 5 DH. La somme du double du nombre de pièces de 2 DH et du triple de celui des pièces de 5 DH est égale à 26. Soit x le nombre de pièces de 2 DH et y le nombre de pièces de 5 DH. Calculer la valeur de y pour x = 3 dans l'équation : 3x + 4y = 8",
+   "subs": [],
+   "comp": "Calcul d'une inconnue",
+   "domain": "Calcul d'une inconnue",
+   "qual": "a_confirmer",
+   "title": "EQ8 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "EQ9",
+   "ex": "Exercice 4 — Mise en équation",
+   "qref": "4.2",
+   "qlabel": "B",
+   "qtxt": "Nadia a des pièces de 2 DH et des pièces de 5 DH. La somme du double du nombre de pièces de 2 DH et du triple de celui des pièces de 5 DH est égale à 26. Soit x le nombre de pièces de 2 DH et y le nombre de pièces de 5 DH. Calculer la valeur de y pour x = 3 dans l'équation : 3x + 4y = 8",
+   "subs": [],
+   "comp": "Calcul d'une inconnue",
+   "domain": "Calcul d'une inconnue",
+   "qual": "a_confirmer",
+   "title": "EQ9 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "EQ10",
+   "ex": "Exercice 4 — Mise en équation",
+   "qref": "4.2",
+   "qlabel": "B",
+   "qtxt": "Nadia a des pièces de 2 DH et des pièces de 5 DH. La somme du double du nombre de pièces de 2 DH et du triple de celui des pièces de 5 DH est égale à 26. Soit x le nombre de pièces de 2 DH et y le nombre de pièces de 5 DH. Calculer la valeur de y pour x = 3 dans l'équation : 3x + 4y = 8",
+   "subs": [],
+   "comp": "Calcul d'une inconnue",
+   "domain": "Calcul d'une inconnue",
+   "qual": "a_confirmer",
+   "title": "EQ10 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "EQ11",
+   "ex": "Exercice 4 — Mise en équation",
+   "qref": "4.2",
+   "qlabel": "B",
+   "qtxt": "Nadia a des pièces de 2 DH et des pièces de 5 DH. La somme du double du nombre de pièces de 2 DH et du triple de celui des pièces de 5 DH est égale à 26. Soit x le nombre de pièces de 2 DH et y le nombre de pièces de 5 DH. Calculer la valeur de y pour x = 3 dans l'équation : 3x + 4y = 8",
+   "subs": [],
+   "comp": "Calcul d'une inconnue",
+   "domain": "Calcul d'une inconnue",
+   "qual": "a_confirmer",
+   "title": "EQ11 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "S1",
+   "ex": "Exercice 5 — Système",
+   "qref": "5.1",
+   "qlabel": "A",
+   "qtxt": "Dans une librairie, Youssef achète 3 cahiers et 2 stylos pour un total de 34 DH. Son amie Yasmine achète 5 cahiers et 1 stylo du même type pour 52 DH. Soit x le prix d'un cahier et y le prix d'un stylo. Traduire cette situation par un système de deux équations du 1er degré à deux inconnues.",
+   "subs": [],
+   "comp": "Traduction en système",
+   "domain": "Traduction en système",
+   "qual": "a_confirmer",
+   "title": "S1 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "S2",
+   "ex": "Exercice 5 — Système",
+   "qref": "5.1",
+   "qlabel": "A",
+   "qtxt": "Dans une librairie, Youssef achète 3 cahiers et 2 stylos pour un total de 34 DH. Son amie Yasmine achète 5 cahiers et 1 stylo du même type pour 52 DH. Soit x le prix d'un cahier et y le prix d'un stylo. Traduire cette situation par un système de deux équations du 1er degré à deux inconnues.",
+   "subs": [],
+   "comp": "Traduction en système",
+   "domain": "Traduction en système",
+   "qual": "a_confirmer",
+   "title": "S2 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "S3",
+   "ex": "Exercice 5 — Système",
+   "qref": "5.1",
+   "qlabel": "A",
+   "qtxt": "Dans une librairie, Youssef achète 3 cahiers et 2 stylos pour un total de 34 DH. Son amie Yasmine achète 5 cahiers et 1 stylo du même type pour 52 DH. Soit x le prix d'un cahier et y le prix d'un stylo. Traduire cette situation par un système de deux équations du 1er degré à deux inconnues.",
+   "subs": [],
+   "comp": "Traduction en système",
+   "domain": "Traduction en système",
+   "qual": "a_confirmer",
+   "title": "S3 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "S4",
+   "ex": "Exercice 5 — Système",
+   "qref": "5.1",
+   "qlabel": "A",
+   "qtxt": "Dans une librairie, Youssef achète 3 cahiers et 2 stylos pour un total de 34 DH. Son amie Yasmine achète 5 cahiers et 1 stylo du même type pour 52 DH. Soit x le prix d'un cahier et y le prix d'un stylo. Traduire cette situation par un système de deux équations du 1er degré à deux inconnues.",
+   "subs": [],
+   "comp": "Traduction en système",
+   "domain": "Traduction en système",
+   "qual": "a_confirmer",
+   "title": "S4 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "S5",
+   "ex": "Exercice 5 — Système",
+   "qref": "5.1",
+   "qlabel": "A",
+   "qtxt": "Dans une librairie, Youssef achète 3 cahiers et 2 stylos pour un total de 34 DH. Son amie Yasmine achète 5 cahiers et 1 stylo du même type pour 52 DH. Soit x le prix d'un cahier et y le prix d'un stylo. Traduire cette situation par un système de deux équations du 1er degré à deux inconnues.",
+   "subs": [],
+   "comp": "Traduction en système",
+   "domain": "Traduction en système",
+   "qual": "a_confirmer",
+   "title": "S5 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "S6",
+   "ex": "Exercice 5 — Système",
+   "qref": "5.1",
+   "qlabel": "A",
+   "qtxt": "Dans une librairie, Youssef achète 3 cahiers et 2 stylos pour un total de 34 DH. Son amie Yasmine achète 5 cahiers et 1 stylo du même type pour 52 DH. Soit x le prix d'un cahier et y le prix d'un stylo. Traduire cette situation par un système de deux équations du 1er degré à deux inconnues.",
+   "subs": [],
+   "comp": "Traduction en système",
+   "domain": "Traduction en système",
+   "qual": "a_confirmer",
+   "title": "S6 — à renseigner",
+   "placeholder": true
+  },
+  {
+   "code": "S7",
+   "ex": "Exercice 5 — Système",
+   "qref": "5.1",
+   "qlabel": "A",
+   "qtxt": "Dans une librairie, Youssef achète 3 cahiers et 2 stylos pour un total de 34 DH. Son amie Yasmine achète 5 cahiers et 1 stylo du même type pour 52 DH. Soit x le prix d'un cahier et y le prix d'un stylo. Traduire cette situation par un système de deux équations du 1er degré à deux inconnues.",
+   "subs": [],
+   "comp": "Traduction en système",
+   "domain": "Traduction en système",
+   "qual": "a_confirmer",
+   "title": "S7 — à renseigner",
+   "placeholder": true
+  }
+ ],
+ "V": [
+  [
+   "V01",
+   "Haute",
+   "Déjà signalé dans le fichier",
+   "1.1 Q1 (Exercice 1)",
+   "L'énoncé annonce « deux cas suivants » ; un seul cas (tarte, Amina, Karima, 1/3 et 2/5) figure sur le scan.",
+   "Quel est le second cas ? Q1 comporte-t-elle deux sous-questions (a et b) ? Quelles sont les options de réponse du second cas ?"
+  ],
+  [
+   "V02",
+   "Haute",
+   "Déjà signalé dans le fichier",
+   "2.2 B, sous-question a (Exercice 2)",
+   "Première expression de la question B partiellement masquée dans le scan ; le fichier contient un texte de substitution, pas l'expression.",
+   "Quelle est l'expression exacte à écrire sous forme d'une puissance ?"
+  ],
+  [
+   "V03",
+   "Moyenne",
+   "Non signalé dans le fichier",
+   "1.1 Q1 (Exercice 1)",
+   "Sur le scan, la ligne « Amina a préparé une tarte … reçue. » est barrée par un trait/une zone du QR code : la transcription a été faite sur une ligne dégradée. Les quatre options (1/3 + 2/5 ; −1/3 + 2/5 ; 1/3 × 2/5 ; 1/3 × 5/2) sont lisibles.",
+   "Confirmer l'énoncé et les quatre options sur l'original. Quelle est la bonne réponse attendue ?"
+  ],
+  [
+   "V04",
+   "Moyenne",
+   "Non signalé dans le fichier",
+   "2.1 A, sous-questions a à e (Exercice 2)",
+   "Le scan montre une déchirure / un pli à droite des lignes de réponse a) à e). Transcription : 3⁴ ; (−4)³ ; (−1,2)² ; (1/2)⁴ ; (−3/4)³.",
+   "Confirmer chaque expression sur l'original (notamment la virgule décimale de (−1,2)² et les signes)."
+  ],
+  [
+   "V05",
+   "Basse",
+   "Non signalé dans le fichier",
+   "2.2 B, sous-question b (Exercice 2)",
+   "« 3 × 3 × 27 » est lisible mais la ligne de réponse est bruitée sur le scan.",
+   "Confirmer l'expression."
+  ],
+  [
+   "V06",
+   "Moyenne",
+   "Non signalé dans le fichier",
+   "5.1 A (Exercice 5) et 4.1 A (Exercice 4)",
+   "La consigne de 5.1 est coupée par le QR code (« … à d » puis « inconnues. ») : « à deux inconnues » est une reconstitution par déduction. La fin de la consigne de 4.1 est aussi au bord du QR code.",
+   "Confirmer la formulation exacte des deux consignes."
+  ],
+  [
+   "V07",
+   "Moyenne",
+   "Non signalé dans le fichier",
+   "4.2 B (Exercice 4)",
+   "L'équation de 4.2 (3x + 4y = 8) n'est pas celle de la situation de 4.1 (« double de x + triple de y = 26 »). Avec x = 3, la valeur de y n'est pas entière.",
+   "Confirmer que 3x + 4y = 8 et x = 3 sont bien les données voulues (et non une erreur de recopie)."
+  ],
+  [
+   "V08",
+   "Moyenne",
+   "Convention posée par moi",
+   "Toutes les questions",
+   "Le scan ne porte aucune lettre de question (seules les sous-questions a) à e) existent). Libellés utilisés dans le fichier : Q1 (Ex.1) ; A–D (Ex.2) ; A–E (Ex.3) ; A–B (Ex.4) ; A (Ex.5). Seul « B » de l'Ex.2 provient de vos échanges.",
+   "Quelle numérotation utiliser (A, B, C… / a, b, c… / Q1, Q2… / numéro de question) ?"
+  ],
+  [
+   "V09",
+   "Basse",
+   "Convention posée par moi",
+   "Titres des 5 exercices",
+   "Le scan indique « Exercice N (x points) » seulement. Titres descriptifs ajoutés : Fractions ; Puissances, racine carrée, équation ; Polynômes ; Mise en équation ; Système.",
+   "Conserver, modifier ou supprimer ces titres."
+  ],
+  [
+   "V10",
+   "Haute",
+   "Convention posée par moi",
+   "13 compétences",
+   "Les noms des 13 compétences reprennent les intitulés de domaine de votre grille (Fractions, Puissances, Produits de puissances, Racine carrée, Équation, Degré du polynôme, Réduction, Addition, Multiplication, Développement, Traduction d'une situation, Calcul d'une inconnue, Traduction en système). Une compétence = une question.",
+   "Intitulés définitifs des compétences ? Une compétence doit-elle couvrir plusieurs questions (ex. « Calcul algébrique » pour Réduction + Addition + Multiplication + Développement) ?"
+  ],
+  [
+   "V11",
+   "Haute",
+   "Rattachement posé par moi",
+   "64 erreurs → questions",
+   "Chaque erreur est rattachée à la question correspondant à sa plage de codes : F1–F6 → 1.1 ; P1–P7 → 2.1 ; P8–P12 → 2.2 ; P13–P15 → 2.3 ; P16–P19 → 2.4 ; C1–C3 → 3.1 ; C4–C8 → 3.2 ; C9–C12 → 3.3 ; C13–C16 → 3.4 ; C17–C21 → 3.5 ; EQ1–EQ6 → 4.1 ; EQ7–EQ11 → 4.2 ; S1–S7 → 5.1.",
+   "Confirmer chaque rattachement."
+  ],
+  [
+   "V12",
+   "Moyenne",
+   "Choix à faire",
+   "Erreurs de 2.1 (P1–P7) et 2.2 (P8–P12)",
+   "Aucune des 64 erreurs n'est limitée à une sous-question : celles de 2.1 sont proposées pour a, b, c, d et e ; celles de 2.2 pour a et b.",
+   "Pour chaque erreur de 2.1 et 2.2 : s'applique-t-elle à toutes les sous-questions ou à certaines seulement ?"
+  ],
+  [
+   "V13",
+   "Moyenne",
+   "Choix à faire",
+   "Champ « domaine » des 64 erreurs",
+   "Le domaine est aujourd'hui identique au nom de la compétence.",
+   "Souhaitez-vous un domaine plus large (ex. « Calcul numérique », « Calcul littéral », « Mise en équation ») distinct de la compétence ?"
+  ],
+  [
+   "V14",
+   "Haute",
+   "Choix à faire",
+   "64 erreurs",
+   "Les 64 erreurs sont « À confirmer » (valeur par défaut).",
+   "Pour chaque erreur : Erreur ponctuelle, Difficulté de maîtrise ou À confirmer."
+  ],
+  [
+   "V15",
+   "Moyenne",
+   "Information absente",
+   "Réponses attendues",
+   "Le fichier ne contient ni réponse attendue ni corrigé : le modèle de grille n'a pas de champ prévu.",
+   "Disposez-vous du corrigé ? Il aiderait à rédiger les descriptions (colonne « Description »). Souhaitez-vous un champ « réponse attendue » dans une évolution ultérieure ?"
+  ]
+ ],
+ "points": {
+  "Exercice 1 — Fractions": [
+   2,
+   2
+  ],
+  "Exercice 2 — Puissances, racine carrée, équation": [
+   9,
+   9
+  ],
+  "Exercice 3 — Polynômes": [
+   5,
+   5.0
+  ],
+  "Exercice 4 — Mise en équation": [
+   2,
+   2
+  ],
+  "Exercice 5 — Système": [
+   2,
+   2
+  ]
+ },
+ "order": [
+  "q1",
+  "q2a",
+  "q2b",
+  "q2c",
+  "q2d",
+  "q3a",
+  "q3b",
+  "q3c",
+  "q3d",
+  "q3e",
+  "q4a",
+  "q4b",
+  "q5a"
+ ],
+ "Q": {
+  "q1": {
+   "ref": "1.1",
+   "label": "Q1"
+  },
+  "q2a": {
+   "ref": "2.1",
+   "label": "A"
+  },
+  "q2b": {
+   "ref": "2.2",
+   "label": "B"
+  },
+  "q2c": {
+   "ref": "2.3",
+   "label": "C"
+  },
+  "q2d": {
+   "ref": "2.4",
+   "label": "D"
+  },
+  "q3a": {
+   "ref": "3.1",
+   "label": "A"
+  },
+  "q3b": {
+   "ref": "3.2",
+   "label": "B"
+  },
+  "q3c": {
+   "ref": "3.3",
+   "label": "C"
+  },
+  "q3d": {
+   "ref": "3.4",
+   "label": "D"
+  },
+  "q3e": {
+   "ref": "3.5",
+   "label": "E"
+  },
+  "q4a": {
+   "ref": "4.1",
+   "label": "A"
+  },
+  "q4b": {
+   "ref": "4.2",
+   "label": "B"
+  },
+  "q5a": {
+   "ref": "5.1",
+   "label": "A"
+  }
+ }
+}
